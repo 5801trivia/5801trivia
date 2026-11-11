@@ -1,5 +1,5 @@
 {
- "generated": "2026-10-13 21:58 UTC",
+ "generated": "2026-11-11 22:58 UTC",
  "venue": "5801 Video Lounge & Cafe, Pittsburgh",
  "nights": [
   {
@@ -114626,23 +114626,1785 @@
    "sources": [
     "Session - 6%2F10%2F2026%2020%3A25%3A54.json"
    ]
+  },
+  {
+   "date": "2026-10-13",
+   "weekday": "Tuesday",
+   "label": null,
+   "real": true,
+   "teams": 38,
+   "standings": [
+    {
+     "team": "Ride Sally's Ride",
+     "total": 557,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Cummin In Hawt",
+     "total": 556,
+     "turtle_pts": 12,
+     "misscon_correct": false,
+     "adjust": -2
+    },
+    {
+     "team": "unseasonably hot and gooey crust pizza cats",
+     "total": 530,
+     "turtle_pts": 0,
+     "misscon_correct": false,
+     "adjust": 10
+    },
+    {
+     "team": "JonBen\u00e9t Rimsey",
+     "total": 512,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Carol Channing Tatum",
+     "total": 510,
+     "turtle_pts": 0,
+     "misscon_correct": false,
+     "adjust": 20
+    },
+    {
+     "team": "Lil Poundcake Farts",
+     "total": 506,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "tom's mechanical birdstache",
+     "total": 504,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Rukas and Friends",
+     "total": 500,
+     "turtle_pts": 0,
+     "misscon_correct": false,
+     "adjust": 20
+    },
+    {
+     "team": "My Drinking Team Has a Trivia Problem",
+     "total": 500,
+     "turtle_pts": 10,
+     "misscon_correct": false,
+     "adjust": 40
+    },
+    {
+     "team": "No Sports Please",
+     "total": 492,
+     "turtle_pts": 0,
+     "misscon_correct": false,
+     "adjust": 20
+    },
+    {
+     "team": "syrab00bies",
+     "total": 488,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "yea cream on it",
+     "total": 466,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "BOGO",
+     "total": 460,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Cherry Panda Paws",
+     "total": 440,
+     "turtle_pts": 0,
+     "misscon_correct": true
+    },
+    {
+     "team": "whiskey and wellbutrin",
+     "total": 432,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Gotta Stay Bi",
+     "total": 414,
+     "turtle_pts": 10,
+     "misscon_correct": false
+    },
+    {
+     "team": "Wolf Birds",
+     "total": 412,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "hi my name is Barry and Im an alcoholic",
+     "total": 410,
+     "turtle_pts": 0,
+     "misscon_correct": false,
+     "adjust": 20
+    },
+    {
+     "team": "Mr Bibb",
+     "total": 390,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Prolapse in Judgment",
+     "total": 376,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Toms Deus Ex Machina of Pickled Enigmas",
+     "total": 374,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Scissor kickers",
+     "total": 372,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Catherine McCunty",
+     "total": 370,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "5ate01",
+     "total": 360,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Serving Fish",
+     "total": 348,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Cunt Wrap Supreme",
+     "total": 344,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "social werk",
+     "total": 330,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Scarlet's Pussy Palace",
+     "total": 326,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Smarty Pints",
+     "total": 312,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "fartttttt",
+     "total": 272,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "PennRico",
+     "total": 262,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "drop your bush",
+     "total": 250,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Neil Forcox",
+     "total": 250,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Cherry Mack",
+     "total": 222,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "uneven labia",
+     "total": 216,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "And They Were Roommates ish",
+     "total": 200,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "double trouble",
+     "total": 190,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Munch Ladies",
+     "total": 80,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    }
+   ],
+   "num_rounds": 7,
+   "round_tags": [
+    {
+     "round_id": "1_keypad",
+     "tag": "trivia",
+     "name": "General Knowledge",
+     "pct": 72,
+     "questions": 16
+    },
+    {
+     "round_id": "2_keypad",
+     "tag": "trivia",
+     "name": "Name That Tune",
+     "pct": 61,
+     "questions": 15
+    },
+    {
+     "round_id": "3_keypad",
+     "tag": "turtle",
+     "name": "Turtle Race",
+     "pct": 9,
+     "questions": 1
+    },
+    {
+     "round_id": "4_keypad",
+     "tag": "trivia",
+     "name": "Current Events",
+     "pct": 68,
+     "questions": 14
+    },
+    {
+     "round_id": "5_keypad",
+     "tag": "trivia",
+     "name": "Wildcard",
+     "pct": 74,
+     "questions": 15
+    },
+    {
+     "round_id": "6_nearest",
+     "tag": "misscon",
+     "name": "Miss Congeniality",
+     "pct": 4,
+     "questions": 1
+    },
+    {
+     "round_id": "7_keypad",
+     "tag": "tiebreaker",
+     "name": "Tiebreaker",
+     "pct": 100,
+     "questions": 1
+    }
+   ],
+   "free_q": {
+    "correct": 26,
+    "answered": 34,
+    "pct": 76
+   },
+   "avg_correct_pct": 69,
+   "turtle": {
+    "round_id": "3_keypad",
+    "winning_turtle": "5",
+    "correct_picks": 3,
+    "total_picks": 33,
+    "winning_teams": [
+     "Cummin In Hawt",
+     "Gotta Stay Bi",
+     "My Drinking Team Has a Trivia Problem"
+    ],
+    "fastest": "Cummin In Hawt"
+   },
+   "miss_congeniality": {
+    "round_id": "6_nearest",
+    "q": "According to the company that makes these things, on average how many of them are owned per person globally?",
+    "answer": "86",
+    "closest_guess": "75",
+    "off": 11,
+    "correct_teams": [
+     "Cherry Panda Paws"
+    ]
+   },
+   "tiebreakers": [
+    {
+     "round_id": "7_keypad",
+     "winners": [
+      "Cummin In Hawt",
+      "Ride Sally's Ride"
+     ]
+    }
+   ],
+   "winner": "Ride Sally's Ride",
+   "high_score": 557,
+   "speed_bonuses": {
+    "Lil Poundcake Farts": 3,
+    "Cherry Mack": 1,
+    "Mr Bibb": 5,
+    "Toms Deus Ex Machina of Pickled Enigmas": 2,
+    "Cherry Panda Paws": 5,
+    "unseasonably hot and gooey crust pizza cats": 5,
+    "Prolapse in Judgment": 3,
+    "PennRico": 1,
+    "Cunt Wrap Supreme": 2,
+    "Smarty Pints": 1,
+    "fartttttt": 1,
+    "Serving Fish": 4,
+    "yea cream on it": 3,
+    "uneven labia": 3,
+    "tom's mechanical birdstache": 3,
+    "syrab00bies": 4,
+    "Cummin In Hawt": 3,
+    "Scarlet's Pussy Palace": 3,
+    "Scissor kickers": 1,
+    "Gotta Stay Bi": 2,
+    "Ride Sally's Ride": 2,
+    "Wolf Birds": 1,
+    "whiskey and wellbutrin": 1,
+    "No Sports Please": 1,
+    "JonBen\u00e9t Rimsey": 1
+   },
+   "round_winners": {
+    "General Knowledge": [
+     "BOGO",
+     "hi my name is Barry and Im an alcoholic",
+     "tom's mechanical birdstache"
+    ],
+    "Name That Tune": [
+     "Lil Poundcake Farts"
+    ],
+    "Current Events": [
+     "unseasonably hot and gooey crust pizza cats"
+    ],
+    "Wildcard": [
+     "No Sports Please"
+    ]
+   },
+   "sources": [
+    "Session - 13%2F10%2F2026%2020%3A22%3A21.json"
+   ]
+  },
+  {
+   "date": "2026-10-20",
+   "weekday": "Tuesday",
+   "label": null,
+   "real": true,
+   "teams": 36,
+   "standings": [
+    {
+     "team": "Ride Sally's Ride",
+     "total": 562,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "tom's mustache has fired another press secretary",
+     "total": 552,
+     "turtle_pts": 0,
+     "misscon_correct": false,
+     "adjust": 18
+    },
+    {
+     "team": "Cummin In Hawt",
+     "total": 544,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "why would pizza cats lie to you?",
+     "total": 524,
+     "turtle_pts": 10,
+     "misscon_correct": false
+    },
+    {
+     "team": "My drinking team has a trivia problem",
+     "total": 510,
+     "turtle_pts": 0,
+     "misscon_correct": false,
+     "adjust": 10
+    },
+    {
+     "team": "you can put ehhhhhhhverything on the pizza",
+     "total": 464,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Prolapse in Judgment",
+     "total": 458,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "No Sports Please",
+     "total": 452,
+     "turtle_pts": 0,
+     "misscon_correct": true
+    },
+    {
+     "team": "Neil Forcox",
+     "total": 440,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "yea cream on it",
+     "total": 432,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Serving Cunt Missing Answers",
+     "total": 424,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "voodoo clams",
+     "total": 422,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Toms Deus Ex Machina of Pickled Enigmas",
+     "total": 420,
+     "turtle_pts": 10,
+     "misscon_correct": false
+    },
+    {
+     "team": "peggers cant be choosers",
+     "total": 420,
+     "turtle_pts": 10,
+     "misscon_correct": false
+    },
+    {
+     "team": "BOGO",
+     "total": 416,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Russian Dolls",
+     "total": 412,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Serving Fish",
+     "total": 402,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Quiz Me Daddy",
+     "total": 400,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "tatosalad",
+     "total": 396,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Chismosas",
+     "total": 390,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Wolf Birds",
+     "total": 382,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Rye or Die",
+     "total": 356,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Munch Ladies",
+     "total": 330,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "ultralight",
+     "total": 314,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Jumpkin Kie",
+     "total": 310,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "gum cutters",
+     "total": 290,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "one of us is on a date",
+     "total": 230,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "fishy woo woo 2",
+     "total": 220,
+     "turtle_pts": 10,
+     "misscon_correct": false
+    },
+    {
+     "team": "Oliver Closehoff",
+     "total": 200,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "triviamaxxing",
+     "total": 154,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "2 little gay girls",
+     "total": 140,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Unleashed Passions",
+     "total": 140,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "snorlax",
+     "total": 122,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "filet o FISH",
+     "total": 100,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Smarty Pints",
+     "total": 70,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Dr C",
+     "total": 10,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    }
+   ],
+   "num_rounds": 7,
+   "round_tags": [
+    {
+     "round_id": "1_keypad",
+     "tag": "trivia",
+     "name": "General Knowledge",
+     "pct": 65,
+     "questions": 15
+    },
+    {
+     "round_id": "2_keypad",
+     "tag": "trivia",
+     "name": "Name That Tune",
+     "pct": 51,
+     "questions": 15
+    },
+    {
+     "round_id": "3_keypad",
+     "tag": "turtle",
+     "name": "Turtle Race",
+     "pct": 13,
+     "questions": 1
+    },
+    {
+     "round_id": "4_keypad",
+     "tag": "trivia",
+     "name": "Current Events",
+     "pct": 62,
+     "questions": 15
+    },
+    {
+     "round_id": "5_keypad",
+     "tag": "other",
+     "name": "Bonus",
+     "pct": 50,
+     "questions": 1
+    },
+    {
+     "round_id": "6_keypad",
+     "tag": "trivia",
+     "name": "Wildcard",
+     "pct": 79,
+     "questions": 15
+    },
+    {
+     "round_id": "7_nearest",
+     "tag": "misscon",
+     "name": "Miss Congeniality",
+     "pct": 4,
+     "questions": 1
+    }
+   ],
+   "free_q": {
+    "correct": 22,
+    "answered": 31,
+    "pct": 71
+   },
+   "avg_correct_pct": 64,
+   "turtle": {
+    "round_id": "3_keypad",
+    "winning_turtle": "3",
+    "correct_picks": 4,
+    "total_picks": 31,
+    "winning_teams": [
+     "Toms Deus Ex Machina of Pickled Enigmas",
+     "fishy woo woo 2",
+     "peggers cant be choosers",
+     "why would pizza cats lie to you?"
+    ],
+    "fastest": "Toms Deus Ex Machina of Pickled Enigmas"
+   },
+   "miss_congeniality": {
+    "round_id": "7_nearest",
+    "q": "How many natural diamonds adorned the nearly four-pound Fantasy Bra worn by Kylie Jenner?",
+    "answer": "4410",
+    "closest_guess": "4689",
+    "off": 279,
+    "correct_teams": [
+     "No Sports Please"
+    ]
+   },
+   "tiebreakers": [],
+   "winner": "Ride Sally's Ride",
+   "high_score": 562,
+   "speed_bonuses": {
+    "Cummin In Hawt": 7,
+    "Rye or Die": 3,
+    "Quiz Me Daddy": 5,
+    "ultralight": 2,
+    "why would pizza cats lie to you?": 7,
+    "Serving Cunt Missing Answers": 2,
+    "tatosalad": 3,
+    "triviamaxxing": 2,
+    "Prolapse in Judgment": 4,
+    "voodoo clams": 1,
+    "peggers cant be choosers": 5,
+    "BOGO": 3,
+    "you can put ehhhhhhhverything on the pizza": 2,
+    "tom's mustache has fired another press secretary": 2,
+    "Toms Deus Ex Machina of Pickled Enigmas": 6,
+    "Ride Sally's Ride": 1,
+    "No Sports Please": 1,
+    "snorlax": 1,
+    "Wolf Birds": 1,
+    "yea cream on it": 1,
+    "Russian Dolls": 1,
+    "Serving Fish": 1
+   },
+   "round_winners": {
+    "General Knowledge": [
+     "why would pizza cats lie to you?"
+    ],
+    "Name That Tune": [
+     "Ride Sally's Ride"
+    ],
+    "Current Events": [
+     "tom's mustache has fired another press secretary"
+    ],
+    "Wildcard": [
+     "Prolapse in Judgment"
+    ]
+   },
+   "sources": [
+    "Session - 20%2F10%2F2026%2020%3A22%3A21.json"
+   ]
+  },
+  {
+   "date": "2026-10-27",
+   "weekday": "Tuesday",
+   "label": null,
+   "real": true,
+   "teams": 37,
+   "standings": [
+    {
+     "team": "Ride Sally's Ride",
+     "total": 594,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "My Drinking Team Has a Trivia Problem",
+     "total": 570,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Cummin In Hawt",
+     "total": 566,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Carol Channing Tatum",
+     "total": 554,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Confessions III Season of the Bitch",
+     "total": 554,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Rukas and Friends",
+     "total": 548,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "tom's halloWEENstache",
+     "total": 540,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "pizza cats flee 5801 after losing election",
+     "total": 532,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "yea cream on it",
+     "total": 526,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "No Sports Please",
+     "total": 524,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Munch Ladies",
+     "total": 520,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "fortnite gamer girls calling all the monsters",
+     "total": 510,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Pumpkin Panda Paws",
+     "total": 488,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Twihards",
+     "total": 460,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Prolips in Judgment",
+     "total": 456,
+     "turtle_pts": 0,
+     "misscon_correct": true
+    },
+    {
+     "team": "Toms Deus Ex Machina of Pickled Enigmas",
+     "total": 444,
+     "turtle_pts": 0,
+     "misscon_correct": false,
+     "adjust": 10
+    },
+    {
+     "team": "syraBOOBies",
+     "total": 440,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "whiskey and wellbutrin",
+     "total": 432,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Wolf Birds",
+     "total": 422,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Russian Dolls",
+     "total": 420,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "JonBen\u00e9t Rimsey",
+     "total": 414,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "spooky snoopy",
+     "total": 412,
+     "turtle_pts": 10,
+     "misscon_correct": false
+    },
+    {
+     "team": "Neil Forcox",
+     "total": 410,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "The Quizly Bear",
+     "total": 410,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "RedRumMates",
+     "total": 404,
+     "turtle_pts": 10,
+     "misscon_correct": false
+    },
+    {
+     "team": "Lil Poundcake Farts",
+     "total": 400,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Catherine McCunty",
+     "total": 396,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "like whatever",
+     "total": 382,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Smarty Pints",
+     "total": 360,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Ya know Blanche we got rats in the cellar",
+     "total": 360,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Serving Cunt Missing Answers",
+     "total": 354,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "mulletmaxxing",
+     "total": 330,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Scream and Cream",
+     "total": 260,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "gum cutters",
+     "total": 220,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "unknown",
+     "total": 190,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Margayrita",
+     "total": 170,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "drop your bush",
+     "total": 160,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    }
+   ],
+   "num_rounds": 6,
+   "round_tags": [
+    {
+     "round_id": "1_keypad",
+     "tag": "trivia",
+     "name": "General Knowledge",
+     "pct": 68,
+     "questions": 15
+    },
+    {
+     "round_id": "2_keypad",
+     "tag": "trivia",
+     "name": "Name That Tune",
+     "pct": 75,
+     "questions": 15
+    },
+    {
+     "round_id": "3_keypad",
+     "tag": "turtle",
+     "name": "Turtle Race",
+     "pct": 6,
+     "questions": 1
+    },
+    {
+     "round_id": "4_keypad",
+     "tag": "trivia",
+     "name": "Current Events",
+     "pct": 72,
+     "questions": 15
+    },
+    {
+     "round_id": "5_keypad",
+     "tag": "trivia",
+     "name": "Wildcard",
+     "pct": 81,
+     "questions": 15
+    },
+    {
+     "round_id": "6_nearest",
+     "tag": "misscon",
+     "name": "Miss Congeniality",
+     "pct": 3,
+     "questions": 1
+    }
+   ],
+   "free_q": {
+    "correct": 24,
+    "answered": 31,
+    "pct": 77
+   },
+   "avg_correct_pct": 74,
+   "turtle": {
+    "round_id": "3_keypad",
+    "winning_turtle": "4",
+    "correct_picks": 2,
+    "total_picks": 33,
+    "winning_teams": [
+     "RedRumMates",
+     "spooky snoopy"
+    ],
+    "fastest": "RedRumMates"
+   },
+   "miss_congeniality": {
+    "round_id": "6_nearest",
+    "q": null,
+    "answer": null,
+    "closest_guess": "275",
+    "off": null,
+    "correct_teams": [
+     "Prolips in Judgment"
+    ]
+   },
+   "tiebreakers": [],
+   "winner": "Ride Sally's Ride",
+   "high_score": 594,
+   "speed_bonuses": {
+    "Serving Cunt Missing Answers": 2,
+    "fortnite gamer girls calling all the monsters": 5,
+    "Carol Channing Tatum": 2,
+    "Prolips in Judgment": 2,
+    "syraBOOBies": 5,
+    "Catherine McCunty": 3,
+    "yea cream on it": 3,
+    "pizza cats flee 5801 after losing election": 1,
+    "Wolf Birds": 1,
+    "Rukas and Friends": 4,
+    "Cummin In Hawt": 3,
+    "Pumpkin Panda Paws": 4,
+    "Ride Sally's Ride": 2,
+    "Lil Poundcake Farts": 5,
+    "tom's halloWEENstache": 5,
+    "RedRumMates": 3,
+    "JonBen\u00e9t Rimsey": 2,
+    "Confessions III Season of the Bitch": 2,
+    "like whatever": 1,
+    "No Sports Please": 2,
+    "Toms Deus Ex Machina of Pickled Enigmas": 2,
+    "whiskey and wellbutrin": 1,
+    "spooky snoopy": 1
+   },
+   "round_winners": {
+    "General Knowledge": [
+     "Cummin In Hawt"
+    ],
+    "Name That Tune": [
+     "tom's halloWEENstache"
+    ],
+    "Current Events": [
+     "No Sports Please"
+    ],
+    "Wildcard": [
+     "My Drinking Team Has a Trivia Problem"
+    ]
+   },
+   "sources": [
+    "Session - 2026-10-27%2020%3A19%3A00.db"
+   ]
+  },
+  {
+   "date": "2026-11-03",
+   "weekday": "Tuesday",
+   "label": null,
+   "real": true,
+   "teams": 29,
+   "standings": [
+    {
+     "team": "My Drinking Team Has a Trivia Problem",
+     "total": 580,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "ehhhhhhhhhhhhhhhhhhhhhhhhhhhhh put it in the pizza",
+     "total": 574,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "tom's mustache voted n'at",
+     "total": 566,
+     "turtle_pts": 0,
+     "misscon_correct": false,
+     "adjust": -12
+    },
+    {
+     "team": "pizza s cats ''incumbent''",
+     "total": 558,
+     "turtle_pts": 0,
+     "misscon_correct": false,
+     "adjust": -10
+    },
+    {
+     "team": "pizza cats",
+     "total": 548,
+     "turtle_pts": 0,
+     "misscon_correct": false,
+     "adjust": -2
+    },
+    {
+     "team": "Carol Channing Tatum",
+     "total": 542,
+     "turtle_pts": 10,
+     "misscon_correct": false
+    },
+    {
+     "team": "Lil Poundcake Farts for the Blue Wave",
+     "total": 536,
+     "turtle_pts": 10,
+     "misscon_correct": false
+    },
+    {
+     "team": "Cummin In Hawt",
+     "total": 536,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "No Sports Please",
+     "total": 530,
+     "turtle_pts": 0,
+     "misscon_correct": true
+    },
+    {
+     "team": "Rukas and Friends",
+     "total": 508,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Neil Forcox",
+     "total": 492,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Blue Kansas",
+     "total": 478,
+     "turtle_pts": 10,
+     "misscon_correct": false
+    },
+    {
+     "team": "Twihards",
+     "total": 470,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Prada Panda Paws",
+     "total": 450,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Smarty Pints",
+     "total": 436,
+     "turtle_pts": 10,
+     "misscon_correct": false
+    },
+    {
+     "team": "Wolf Birds",
+     "total": 432,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Serving Cunt Missing Answers",
+     "total": 426,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Prolapse in Judgment",
+     "total": 414,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "lexi's clit",
+     "total": 414,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "JonBen\u00e9t Rimsey",
+     "total": 402,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Toms Deus Ex Machina of Pickled Enigmas",
+     "total": 374,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "PEEGS",
+     "total": 350,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "lexi girl loves pierogies",
+     "total": 332,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "syracuties",
+     "total": 274,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "hi my name is Tom and Im an alcoholic",
+     "total": 250,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "BIG BOY",
+     "total": 232,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Fish Puss",
+     "total": 220,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Quiz Me Daddy",
+     "total": 186,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "drop your bush",
+     "total": 142,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    }
+   ],
+   "num_rounds": 7,
+   "round_tags": [
+    {
+     "round_id": "1_keypad",
+     "tag": "trivia",
+     "name": "General Knowledge",
+     "pct": 71,
+     "questions": 16
+    },
+    {
+     "round_id": "2_keypad",
+     "tag": "trivia",
+     "name": "Name That Tune",
+     "pct": 82,
+     "questions": 15
+    },
+    {
+     "round_id": "3_nearest",
+     "tag": "tiebreaker",
+     "name": "Tiebreaker",
+     "pct": 25,
+     "questions": 1
+    },
+    {
+     "round_id": "4_keypad",
+     "tag": "turtle",
+     "name": "Turtle Race",
+     "pct": 15,
+     "questions": 1
+    },
+    {
+     "round_id": "5_keypad",
+     "tag": "trivia",
+     "name": "Current Events",
+     "pct": 72,
+     "questions": 15
+    },
+    {
+     "round_id": "6_keypad",
+     "tag": "trivia",
+     "name": "Wildcard",
+     "pct": 82,
+     "questions": 15
+    },
+    {
+     "round_id": "7_nearest",
+     "tag": "misscon",
+     "name": "Miss Congeniality",
+     "pct": 5,
+     "questions": 1
+    }
+   ],
+   "free_q": {
+    "correct": 20,
+    "answered": 25,
+    "pct": 80
+   },
+   "avg_correct_pct": 76,
+   "turtle": {
+    "round_id": "4_keypad",
+    "winning_turtle": "2",
+    "correct_picks": 4,
+    "total_picks": 26,
+    "winning_teams": [
+     "Blue Kansas",
+     "Carol Channing Tatum",
+     "Lil Poundcake Farts for the Blue Wave",
+     "Smarty Pints"
+    ],
+    "fastest": "Smarty Pints"
+   },
+   "miss_congeniality": {
+    "round_id": "7_nearest",
+    "q": "According to the Smithsonian, approximately how many sequins cover EACH of its ruby slippers worn by Judy Garland in The Wizard of Oz?",
+    "answer": "2400",
+    "closest_guess": "1812",
+    "off": 588,
+    "correct_teams": [
+     "No Sports Please"
+    ]
+   },
+   "tiebreakers": [
+    {
+     "round_id": "3_nearest",
+     "winners": [
+      "pizza cats"
+     ]
+    }
+   ],
+   "winner": "My Drinking Team Has a Trivia Problem",
+   "high_score": 580,
+   "speed_bonuses": {
+    "lexi girl loves pierogies": 1,
+    "pizza cats": 4,
+    "Rukas and Friends": 4,
+    "Lil Poundcake Farts for the Blue Wave": 3,
+    "tom's mustache voted n'at": 4,
+    "Blue Kansas": 4,
+    "Cummin In Hawt": 3,
+    "pizza s cats ''incumbent''": 4,
+    "Serving Cunt Missing Answers": 3,
+    "BIG BOY": 1,
+    "Prada Panda Paws": 5,
+    "Smarty Pints": 4,
+    "syracuties": 2,
+    "Prolapse in Judgment": 2,
+    "lexi's clit": 2,
+    "ehhhhhhhhhhhhhhhhhhhhhhhhhhhhh put it in the pizza": 2,
+    "drop your bush": 1,
+    "JonBen\u00e9t Rimsey": 1,
+    "Carol Channing Tatum": 1,
+    "Quiz Me Daddy": 3,
+    "Toms Deus Ex Machina of Pickled Enigmas": 2,
+    "No Sports Please": 4,
+    "Wolf Birds": 1,
+    "Neil Forcox": 1
+   },
+   "round_winners": {
+    "General Knowledge": [
+     "tom's mustache voted n'at"
+    ],
+    "Name That Tune": [
+     "My Drinking Team Has a Trivia Problem",
+     "Neil Forcox",
+     "pizza cats",
+     "pizza s cats ''incumbent''"
+    ],
+    "Current Events": [
+     "tom's mustache voted n'at"
+    ],
+    "Wildcard": [
+     "ehhhhhhhhhhhhhhhhhhhhhhhhhhhhh put it in the pizza"
+    ]
+   },
+   "sources": [
+    "Session - 2026-11-03%2020%3A22%3A21.db"
+   ]
+  },
+  {
+   "date": "2026-11-10",
+   "weekday": "Tuesday",
+   "label": null,
+   "real": true,
+   "teams": 38,
+   "standings": [
+    {
+     "team": "Ride Sally's Ride",
+     "total": 554,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "My Drinking Team Has a Trivia Problem",
+     "total": 550,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Cummin In Hawt",
+     "total": 548,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "the gales of tom's mustache",
+     "total": 548,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "fortnite gamer girls' consummated marital bed soon",
+     "total": 514,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "ehhhhhhhhhhh put it in the pizza",
+     "total": 506,
+     "turtle_pts": 0,
+     "misscon_correct": false,
+     "adjust": 10
+    },
+    {
+     "team": "hi my name is Tom and Im an alcoholic",
+     "total": 442,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "BOGO",
+     "total": 442,
+     "turtle_pts": 10,
+     "misscon_correct": false
+    },
+    {
+     "team": "yea cream on it",
+     "total": 440,
+     "turtle_pts": 10,
+     "misscon_correct": false
+    },
+    {
+     "team": "Look at this dog",
+     "total": 436,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "corporate espizzanage cats",
+     "total": 416,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Serving Cunt Missing Answers",
+     "total": 414,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Toms Deus Ex Machina of Pickled Enigmas",
+     "total": 410,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Rukas and Friends",
+     "total": 404,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "PEEGS",
+     "total": 402,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "TOPSRULE",
+     "total": 400,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "No Sports Please",
+     "total": 394,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Neil Forcox",
+     "total": 390,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Prolapse in Judgment",
+     "total": 372,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Una's Bitches",
+     "total": 370,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "munch ladies",
+     "total": 362,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Wolf Birds",
+     "total": 352,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "iPad kidz",
+     "total": 340,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Serving Fish",
+     "total": 330,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Smarty Pints",
+     "total": 330,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "like whatever",
+     "total": 324,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "rim reapers",
+     "total": 324,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Lil Poundcake Farts",
+     "total": 318,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Bluekakke",
+     "total": 304,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Catherine McCunty",
+     "total": 302,
+     "turtle_pts": 0,
+     "misscon_correct": true
+    },
+    {
+     "team": "JonBen\u00e9t Rimsey",
+     "total": 294,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Unleashed Passions",
+     "total": 290,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Swamp Monsters",
+     "total": 290,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Golden Gays",
+     "total": 260,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "gum cutters",
+     "total": 132,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "nurse girls",
+     "total": 110,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "Hugh G Rection",
+     "total": 0,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    },
+    {
+     "team": "filet o FISH",
+     "total": 0,
+     "turtle_pts": 0,
+     "misscon_correct": false
+    }
+   ],
+   "num_rounds": 6,
+   "round_tags": [
+    {
+     "round_id": "1_keypad",
+     "tag": "trivia",
+     "name": "General Knowledge",
+     "pct": 76,
+     "questions": 15
+    },
+    {
+     "round_id": "2_keypad",
+     "tag": "trivia",
+     "name": "Name That Tune",
+     "pct": 48,
+     "questions": 15
+    },
+    {
+     "round_id": "3_keypad",
+     "tag": "turtle",
+     "name": "Turtle Race",
+     "pct": 6,
+     "questions": 1
+    },
+    {
+     "round_id": "4_keypad",
+     "tag": "trivia",
+     "name": "Current Events",
+     "pct": 72,
+     "questions": 16
+    },
+    {
+     "round_id": "5_keypad",
+     "tag": "trivia",
+     "name": "Wildcard",
+     "pct": 63,
+     "questions": 15
+    },
+    {
+     "round_id": "6_nearest",
+     "tag": "misscon",
+     "name": "Miss Congeniality",
+     "pct": 3,
+     "questions": 1
+    }
+   ],
+   "free_q": {
+    "correct": 29,
+    "answered": 32,
+    "pct": 91
+   },
+   "avg_correct_pct": 65,
+   "turtle": {
+    "round_id": "3_keypad",
+    "winning_turtle": "6",
+    "correct_picks": 2,
+    "total_picks": 32,
+    "winning_teams": [
+     "BOGO",
+     "yea cream on it"
+    ],
+    "fastest": "BOGO"
+   },
+   "miss_congeniality": {
+    "round_id": "6_nearest",
+    "q": "The Whopper was created in 1957 by Burger King founder James McLamore and sold for how many cents in the US?",
+    "answer": "37",
+    "closest_guess": "42",
+    "off": 5,
+    "correct_teams": [
+     "Catherine McCunty"
+    ]
+   },
+   "tiebreakers": [],
+   "winner": "Ride Sally's Ride",
+   "high_score": 554,
+   "speed_bonuses": {
+    "Lil Poundcake Farts": 4,
+    "fortnite gamer girls' consummated marital bed soon": 7,
+    "Look at this dog": 3,
+    "Cummin In Hawt": 4,
+    "hi my name is Tom and Im an alcoholic": 1,
+    "corporate espizzanage cats": 3,
+    "gum cutters": 1,
+    "Ride Sally's Ride": 2,
+    "rim reapers": 2,
+    "ehhhhhhhhhhh put it in the pizza": 3,
+    "like whatever": 2,
+    "Serving Cunt Missing Answers": 2,
+    "the gales of tom's mustache": 4,
+    "Toms Deus Ex Machina of Pickled Enigmas": 5,
+    "Rukas and Friends": 2,
+    "yea cream on it": 5,
+    "PEEGS": 1,
+    "BOGO": 2,
+    "No Sports Please": 2,
+    "JonBen\u00e9t Rimsey": 2,
+    "Bluekakke": 2,
+    "Prolapse in Judgment": 1,
+    "Wolf Birds": 1,
+    "munch ladies": 1
+   },
+   "round_winners": {
+    "General Knowledge": [
+     "Cummin In Hawt"
+    ],
+    "Name That Tune": [
+     "the gales of tom's mustache"
+    ],
+    "Current Events": [
+     "Cummin In Hawt"
+    ],
+    "Wildcard": [
+     "Cummin In Hawt",
+     "My Drinking Team Has a Trivia Problem"
+    ]
+   },
+   "sources": [
+    "Session - 2026-11-10%2020%3A22%3A18.db"
+   ]
   }
  ],
  "teams_alltime": [
   {
    "team": "Cummin In Hawt",
-   "games": 323,
+   "games": 328,
    "wins": 67,
-   "points": 166195,
+   "points": 168945,
    "best": 594,
-   "turtle_wins": 47,
+   "turtle_wins": 48,
    "misscon": 17,
-   "last_seen": "2026-10-06",
-   "fastest": 834,
+   "last_seen": "2026-11-10",
+   "fastest": 854,
    "round_wins": {
-    "General Knowledge": 50,
-    "Current Events": 58,
-    "Wildcard": 31,
+    "General Knowledge": 52,
+    "Current Events": 59,
+    "Wildcard": 32,
     "Name That Tune": 69,
     "Wildcard 2": 11,
     "Wildcard 3": 1
@@ -114656,16 +116418,16 @@
   },
   {
    "team": "BOGO",
-   "games": 306,
+   "games": 309,
    "wins": 15,
-   "points": 145027,
+   "points": 146345,
    "best": 582,
-   "turtle_wins": 40,
+   "turtle_wins": 41,
    "misscon": 12,
-   "last_seen": "2026-10-06",
-   "fastest": 245,
+   "last_seen": "2026-11-10",
+   "fastest": 250,
    "round_wins": {
-    "General Knowledge": 27,
+    "General Knowledge": 28,
     "Current Events": 15,
     "Name That Tune": 13,
     "Wildcard": 26,
@@ -114684,14 +116446,14 @@
   },
   {
    "team": "Carol Channing",
-   "games": 245,
+   "games": 248,
    "wins": 8,
-   "points": 116064,
+   "points": 117670,
    "best": 594,
-   "turtle_wins": 42,
+   "turtle_wins": 43,
    "misscon": 8,
-   "last_seen": "2026-09-29",
-   "fastest": 220,
+   "last_seen": "2026-11-03",
+   "fastest": 223,
    "round_wins": {
     "Current Events": 6,
     "General Knowledge": 9,
@@ -114713,14 +116475,14 @@
   },
   {
    "team": "hi my name is Tom and Im an alcoholic",
-   "games": 281,
+   "games": 283,
    "wins": 2,
-   "points": 115862,
+   "points": 116554,
    "best": 568,
    "turtle_wins": 38,
    "misscon": 13,
-   "last_seen": "2026-09-15",
-   "fastest": 415,
+   "last_seen": "2026-11-10",
+   "fastest": 416,
    "round_wins": {
     "Current Events": 7,
     "Wildcard": 5,
@@ -114736,17 +116498,17 @@
   },
   {
    "team": "No Sports Please",
-   "games": 225,
+   "games": 230,
    "wins": 23,
-   "points": 112746,
+   "points": 115138,
    "best": 606,
    "turtle_wins": 36,
-   "misscon": 7,
-   "last_seen": "2026-10-06",
-   "fastest": 457,
+   "misscon": 9,
+   "last_seen": "2026-11-10",
+   "fastest": 467,
    "round_wins": {
-    "Current Events": 22,
-    "Wildcard": 28,
+    "Current Events": 23,
+    "Wildcard": 29,
     "General Knowledge": 22,
     "Name That Tune": 13,
     "Wildcard 2": 5
@@ -114817,19 +116579,19 @@
   },
   {
    "team": "Ride Sally's Ride",
-   "games": 172,
-   "wins": 31,
-   "points": 90179,
-   "best": 584,
+   "games": 176,
+   "wins": 35,
+   "points": 92446,
+   "best": 594,
    "turtle_wins": 28,
    "misscon": 4,
-   "last_seen": "2026-10-06",
-   "fastest": 285,
+   "last_seen": "2026-11-10",
+   "fastest": 292,
    "round_wins": {
     "Current Events": 31,
     "Wildcard": 13,
     "General Knowledge": 21,
-    "Name That Tune": 35,
+    "Name That Tune": 36,
     "Wildcard 2": 4
    },
    "aka": [
@@ -114842,19 +116604,19 @@
   },
   {
    "team": "The Pizza Cats",
-   "games": 166,
+   "games": 171,
    "wins": 29,
-   "points": 87114,
+   "points": 90222,
    "best": 602,
-   "turtle_wins": 22,
+   "turtle_wins": 23,
    "misscon": 14,
-   "last_seen": "2026-10-06",
-   "fastest": 553,
+   "last_seen": "2026-11-10",
+   "fastest": 577,
    "round_wins": {
-    "General Knowledge": 39,
+    "General Knowledge": 40,
     "Wildcard": 31,
-    "Name That Tune": 18,
-    "Current Events": 15,
+    "Name That Tune": 19,
+    "Current Events": 16,
     "Wildcard 2": 3,
     "Wildcard 4": 1
    },
@@ -114876,6 +116638,7 @@
     "biden died in 2020 and was replaced by a pizza cat",
     "can pizza cats make",
     "cats anticipate a pizzaful transition of power",
+    "corporate espizzanage cats",
     "deep dish pizza cats",
     "extra melty cheese pizza cats",
     "fist emoji usa emoji fire emoji pizzacat emoji",
@@ -114922,6 +116685,7 @@
     "pizza cats declare 6 hours of martial claw",
     "pizza cats don't need to dope WINK",
     "pizza cats dropping",
+    "pizza cats flee 5801 after losing election",
     "pizza cats for secretary of mouse safety",
     "pizza cats get 2x as many speed bonuses on cocaine",
     "pizza cats get 69 months for pizza fraud",
@@ -114950,6 +116714,7 @@
     "pizza matts! here we",
     "pizza pats",
     "pizza pi cats",
+    "pizza s cats ''incumbent''",
     "pizza scat",
     "pizza snow leopards",
     "pizzaAHHHHHHHH cats",
@@ -114970,12 +116735,40 @@
     "thomas p walter? the p is for pizza cats",
     "tom promised pizza cats he'll never leave again",
     "u can still join the fbi if u had sex w a pizzacat",
+    "unseasonably hot and gooey crust pizza cats",
     "v pizza cats",
     "vote no yes no on pizza cats",
     "vote pizza cats!",
     "we're going to have to invite the pizza cats",
+    "why would pizza cats lie to you?",
     "you are legally required to respect the pizza cats",
     "you'll never catch pizza cats in the catering cart"
+   ]
+  },
+  {
+   "team": "Rukas and Friends",
+   "games": 172,
+   "wins": 2,
+   "points": 80377,
+   "best": 570,
+   "turtle_wins": 19,
+   "misscon": 7,
+   "last_seen": "2026-11-10",
+   "fastest": 350,
+   "round_wins": {
+    "General Knowledge": 4,
+    "Name That Tune": 11,
+    "Wildcard 2": 4,
+    "Wildcard 3": 1,
+    "Wildcard": 3,
+    "Current Events": 5
+   },
+   "aka": [
+    "Ruckus and Friends",
+    "Rukas",
+    "Rukas and Friends 40 Baby!!!",
+    "Rukas and no friends",
+    "Rukus and no Friends"
    ]
   },
   {
@@ -115004,40 +116797,14 @@
    ]
   },
   {
-   "team": "Rukas and Friends",
-   "games": 168,
-   "wins": 2,
-   "points": 78417,
-   "best": 570,
-   "turtle_wins": 19,
-   "misscon": 7,
-   "last_seen": "2026-09-29",
-   "fastest": 340,
-   "round_wins": {
-    "General Knowledge": 4,
-    "Name That Tune": 11,
-    "Wildcard 2": 4,
-    "Wildcard 3": 1,
-    "Wildcard": 3,
-    "Current Events": 5
-   },
-   "aka": [
-    "Ruckus and Friends",
-    "Rukas",
-    "Rukas and Friends 40 Baby!!!",
-    "Rukas and no friends",
-    "Rukus and no Friends"
-   ]
-  },
-  {
    "team": "Hugh G Rection",
-   "games": 194,
+   "games": 195,
    "wins": 0,
    "points": 75032,
    "best": 502,
    "turtle_wins": 29,
    "misscon": 6,
-   "last_seen": "2026-09-01",
+   "last_seen": "2026-11-10",
    "fastest": 159,
    "round_wins": {
     "General Knowledge": 1,
@@ -115055,18 +116822,18 @@
   },
   {
    "team": "The ehhhhh Crew",
-   "games": 141,
+   "games": 143,
    "wins": 18,
-   "points": 71906,
+   "points": 72986,
    "best": 604,
    "turtle_wins": 19,
    "misscon": 4,
-   "last_seen": "2026-10-06",
-   "fastest": 387,
+   "last_seen": "2026-11-10",
+   "fastest": 392,
    "round_wins": {
     "Name That Tune": 21,
     "General Knowledge": 9,
-    "Wildcard": 19,
+    "Wildcard": 20,
     "Wildcard 2": 2,
     "Wildcard 3": 2,
     "Current Events": 10
@@ -115212,18 +116979,18 @@
   },
   {
    "team": "Tom's 'Stache",
-   "games": 124,
+   "games": 129,
    "wins": 5,
-   "points": 60608,
+   "points": 63318,
    "best": 574,
    "turtle_wins": 23,
    "misscon": 7,
-   "last_seen": "2026-10-06",
-   "fastest": 261,
+   "last_seen": "2026-11-10",
+   "fastest": 279,
    "round_wins": {
-    "General Knowledge": 7,
-    "Name That Tune": 8,
-    "Current Events": 9,
+    "General Knowledge": 9,
+    "Name That Tune": 10,
+    "Current Events": 11,
     "Wildcard": 7
    },
    "aka": [
@@ -115240,6 +117007,7 @@
     "new year same tom's mustache",
     "not tom's mustache A",
     "punxsutomney's philstache",
+    "the gales of tom's mustache",
     "the ides of tom's marchstache",
     "toasted tom's earth daystache",
     "tom's LINDSEY GRAHAM IS IN HELL HAHAHAHAHAHAstache",
@@ -115265,6 +117033,7 @@
     "tom's gay69420stache",
     "tom's gaystache",
     "tom's gravestache",
+    "tom's halloWEENstache",
     "tom's hashtag blessedstache",
     "tom's haystache ride",
     "tom's hoist the conestache",
@@ -115277,6 +117046,7 @@
     "tom's mardi grastache",
     "tom's mardistache",
     "tom's martial lawstache",
+    "tom's mechanical birdstache",
     "tom's memorial mustache",
     "tom's meteorological springstache",
     "tom's mini stache",
@@ -115286,9 +117056,11 @@
     "tom's mustache 4 mayor",
     "tom's mustache 4 prez",
     "tom's mustache has dropped out of ed sheerans tour",
+    "tom's mustache has fired another press secretary",
     "tom's mustache hates AI 'art'",
     "tom's mustache misses dolly",
     "tom's mustache says happy belated birthday vinny",
+    "tom's mustache voted n'at",
     "tom's nothing ever happens mustache",
     "tom's picklestache",
     "tom's pollen stache",
@@ -115329,19 +117101,19 @@
   },
   {
    "team": "My Drinking Team Has a Trivia Problem",
-   "games": 115,
-   "wins": 11,
-   "points": 58146,
+   "games": 120,
+   "wins": 12,
+   "points": 60856,
    "best": 588,
-   "turtle_wins": 23,
+   "turtle_wins": 24,
    "misscon": 4,
-   "last_seen": "2026-10-06",
+   "last_seen": "2026-11-10",
    "fastest": 84,
    "round_wins": {
-    "Wildcard": 7,
+    "Wildcard": 9,
     "Current Events": 11,
     "General Knowledge": 2,
-    "Name That Tune": 6,
+    "Name That Tune": 7,
     "Wildcard 2": 1
    },
    "aka": [
@@ -115377,14 +117149,14 @@
   },
   {
    "team": "JonBen\u00e9t Rimsey",
-   "games": 93,
+   "games": 97,
    "wins": 0,
-   "points": 37102,
+   "points": 38724,
    "best": 528,
    "turtle_wins": 15,
    "misscon": 4,
-   "last_seen": "2026-09-29",
-   "fastest": 138,
+   "last_seen": "2026-11-10",
+   "fastest": 144,
    "round_wins": {
     "Wildcard": 3,
     "Wildcard 2": 1,
@@ -115399,6 +117171,36 @@
     "JonBen\u00e9t Rimsey's Birthday",
     "Peque\u00f1o JonBen\u00e9t Rimsey",
     "Save JonBen\u00e9t Rimsey Save the World"
+   ]
+  },
+  {
+   "team": "Lil Poundcake Farts",
+   "games": 97,
+   "wins": 0,
+   "points": 38254,
+   "best": 556,
+   "turtle_wins": 15,
+   "misscon": 3,
+   "last_seen": "2026-11-10",
+   "fastest": 492,
+   "round_wins": {
+    "Name That Tune": 4,
+    "Wildcard 2": 2,
+    "Wildcard": 4,
+    "Current Events": 1
+   },
+   "aka": [
+    "40 Lil Poundcake Farts on Tom",
+    "Lil Poundcake Farts 9 to 5",
+    "Lil Poundcake Farts Birthday",
+    "Lil Poundcake Farts Is A Grotsky Little Biotch",
+    "Lil Poundcake Farts RIP Kirby",
+    "Lil Poundcake Farts for the Blue Wave",
+    "Lil Poundcake Farts on Peegs",
+    "Lil Poundcake Farts on Santa's Lap",
+    "Lil Poundcake Farts' Brother's Birthday",
+    "Peque\u00f1a Poundcake Farts",
+    "lil poundcake farts"
    ]
   },
   {
@@ -115421,35 +117223,6 @@
    },
    "aka": [
     "The Burgh's Best Bot"
-   ]
-  },
-  {
-   "team": "Lil Poundcake Farts",
-   "games": 93,
-   "wins": 0,
-   "points": 36494,
-   "best": 556,
-   "turtle_wins": 14,
-   "misscon": 3,
-   "last_seen": "2026-09-29",
-   "fastest": 477,
-   "round_wins": {
-    "Name That Tune": 3,
-    "Wildcard 2": 2,
-    "Wildcard": 4,
-    "Current Events": 1
-   },
-   "aka": [
-    "40 Lil Poundcake Farts on Tom",
-    "Lil Poundcake Farts 9 to 5",
-    "Lil Poundcake Farts Birthday",
-    "Lil Poundcake Farts Is A Grotsky Little Biotch",
-    "Lil Poundcake Farts RIP Kirby",
-    "Lil Poundcake Farts on Peegs",
-    "Lil Poundcake Farts on Santa's Lap",
-    "Lil Poundcake Farts' Brother's Birthday",
-    "Peque\u00f1a Poundcake Farts",
-    "lil poundcake farts"
    ]
   },
   {
@@ -115568,14 +117341,14 @@
   },
   {
    "team": "Peggers Cant Be Choosers",
-   "games": 54,
+   "games": 55,
    "wins": 6,
-   "points": 25396,
+   "points": 25816,
    "best": 562,
-   "turtle_wins": 10,
+   "turtle_wins": 11,
    "misscon": 0,
-   "last_seen": "2026-08-18",
-   "fastest": 103,
+   "last_seen": "2026-10-20",
+   "fastest": 108,
    "round_wins": {
     "Current Events": 6,
     "Name That Tune": 6,
@@ -115636,6 +117409,21 @@
    ]
   },
   {
+   "team": "Serving Fish",
+   "games": 51,
+   "wins": 0,
+   "points": 21900,
+   "best": 530,
+   "turtle_wins": 11,
+   "misscon": 0,
+   "last_seen": "2026-11-10",
+   "fastest": 64,
+   "round_wins": {
+    "General Knowledge": 1
+   },
+   "aka": []
+  },
+  {
    "team": "CrankieFrankie",
    "games": 47,
    "wins": 0,
@@ -115679,30 +117467,15 @@
    ]
   },
   {
-   "team": "Serving Fish",
-   "games": 48,
-   "wins": 0,
-   "points": 20820,
-   "best": 530,
-   "turtle_wins": 11,
-   "misscon": 0,
-   "last_seen": "2026-10-06",
-   "fastest": 59,
-   "round_wins": {
-    "General Knowledge": 1
-   },
-   "aka": []
-  },
-  {
    "team": "Quiz Me Daddy",
-   "games": 43,
+   "games": 45,
    "wins": 0,
-   "points": 18835,
+   "points": 19421,
    "best": 566,
    "turtle_wins": 8,
    "misscon": 1,
-   "last_seen": "2026-09-15",
-   "fastest": 154,
+   "last_seen": "2026-11-03",
+   "fastest": 162,
    "round_wins": {
     "Wildcard": 1,
     "Current Events": 2,
@@ -115777,38 +117550,15 @@
    ]
   },
   {
-   "team": "Mr Bibb",
+   "team": "Fortnite Gamer Girls",
    "games": 36,
    "wins": 1,
-   "points": 16386,
-   "best": 572,
-   "turtle_wins": 7,
-   "misscon": 1,
-   "last_seen": "2026-09-29",
-   "fastest": 148,
-   "round_wins": {
-    "Wildcard 2": 2,
-    "Current Events": 3,
-    "Name That Tune": 1,
-    "Wildcard": 1,
-    "General Knowledge": 1,
-    "Wildcard 3": 1
-   },
-   "aka": [
-    "Mr Bibb And The Stache",
-    "Mr Bibb is Lovin' Touchin' Squeezin'"
-   ]
-  },
-  {
-   "team": "Fortnite Gamer Girls",
-   "games": 34,
-   "wins": 1,
-   "points": 16132,
+   "points": 17156,
    "best": 576,
    "turtle_wins": 6,
    "misscon": 2,
-   "last_seen": "2026-10-06",
-   "fastest": 126,
+   "last_seen": "2026-11-10",
+   "fastest": 138,
    "round_wins": {
     "Wildcard 3": 1,
     "General Knowledge": 5,
@@ -115827,43 +117577,47 @@
     "Toms fortnite gamer",
     "Two doors down with fortnite gamer girls",
     "fortnite gamer ghouls hocus pocus uranus",
+    "fortnite gamer girls calling all the monsters",
     "fortnite gamer girls not in croatia",
     "fortnite gamer girls say happy birthday john",
     "fortnite gamer girls touring stateside this heyday",
+    "fortnite gamer girls' consummated marital bed soon",
     "holding space for fortnite gamer girls",
     "mama a Fortnite gamer girl behind you"
    ]
   },
   {
-   "team": "uneven labia",
-   "games": 49,
-   "wins": 0,
-   "points": 15772,
-   "best": 498,
-   "turtle_wins": 3,
-   "misscon": 3,
-   "last_seen": "2026-08-11",
-   "fastest": 107,
+   "team": "Mr Bibb",
+   "games": 37,
+   "wins": 1,
+   "points": 16776,
+   "best": 572,
+   "turtle_wins": 7,
+   "misscon": 1,
+   "last_seen": "2026-10-13",
+   "fastest": 153,
    "round_wins": {
-    "General Knowledge": 3,
-    "Current Events": 1,
-    "Wildcard 2": 1,
-    "Name That Tune": 1
+    "Wildcard 2": 2,
+    "Current Events": 3,
+    "Name That Tune": 1,
+    "Wildcard": 1,
+    "General Knowledge": 1,
+    "Wildcard 3": 1
    },
    "aka": [
-    "uneven Slaybia",
-    "uneven slaybia"
+    "Mr Bibb And The Stache",
+    "Mr Bibb is Lovin' Touchin' Squeezin'"
    ]
   },
   {
    "team": "Twihards",
-   "games": 37,
+   "games": 39,
    "wins": 0,
-   "points": 15434,
+   "points": 16364,
    "best": 554,
    "turtle_wins": 6,
    "misscon": 0,
-   "last_seen": "2026-09-08",
+   "last_seen": "2026-11-03",
    "fastest": 31,
    "round_wins": {
     "General Knowledge": 2,
@@ -115876,15 +117630,36 @@
    ]
   },
   {
-   "team": "Gum Cutters",
-   "games": 71,
+   "team": "uneven labia",
+   "games": 50,
    "wins": 0,
-   "points": 14938,
+   "points": 15988,
+   "best": 498,
+   "turtle_wins": 3,
+   "misscon": 3,
+   "last_seen": "2026-10-13",
+   "fastest": 110,
+   "round_wins": {
+    "General Knowledge": 3,
+    "Current Events": 1,
+    "Wildcard 2": 1,
+    "Name That Tune": 1
+   },
+   "aka": [
+    "uneven Slaybia",
+    "uneven slaybia"
+   ]
+  },
+  {
+   "team": "Gum Cutters",
+   "games": 74,
+   "wins": 0,
+   "points": 15580,
    "best": 468,
    "turtle_wins": 6,
    "misscon": 0,
-   "last_seen": "2026-10-06",
-   "fastest": 63,
+   "last_seen": "2026-11-10",
+   "fastest": 64,
    "round_wins": {},
    "aka": [
     "40 gum cutters stuck in tom's mustache",
@@ -115895,6 +117670,24 @@
     "gum cutters for ems' birthday",
     "pumpkin spice gum cutters",
     "state of the gum cutters"
+   ]
+  },
+  {
+   "team": "whiskey and wellbutrin",
+   "games": 35,
+   "wins": 0,
+   "points": 14647,
+   "best": 500,
+   "turtle_wins": 1,
+   "misscon": 1,
+   "last_seen": "2026-10-27",
+   "fastest": 32,
+   "round_wins": {
+    "General Knowledge": 1
+   },
+   "aka": [
+    "Whiskey and Wellbutrin",
+    "whiskey and wellbutr"
    ]
   },
   {
@@ -115914,6 +117707,24 @@
    "aka": []
   },
   {
+   "team": "PEEGS",
+   "games": 37,
+   "wins": 0,
+   "points": 14558,
+   "best": 492,
+   "turtle_wins": 3,
+   "misscon": 0,
+   "last_seen": "2026-11-10",
+   "fastest": 42,
+   "round_wins": {},
+   "aka": [
+    "Tom's 40 year old PEEG meat",
+    "peeg",
+    "peegs",
+    "the popes peegs"
+   ]
+  },
+  {
    "team": "Squirrel Friends",
    "games": 30,
    "wins": 2,
@@ -115931,42 +117742,6 @@
    },
    "aka": [
     "squirrel friends"
-   ]
-  },
-  {
-   "team": "PEEGS",
-   "games": 35,
-   "wins": 0,
-   "points": 13806,
-   "best": 492,
-   "turtle_wins": 3,
-   "misscon": 0,
-   "last_seen": "2026-10-06",
-   "fastest": 41,
-   "round_wins": {},
-   "aka": [
-    "Tom's 40 year old PEEG meat",
-    "peeg",
-    "peegs",
-    "the popes peegs"
-   ]
-  },
-  {
-   "team": "whiskey and wellbutrin",
-   "games": 33,
-   "wins": 0,
-   "points": 13783,
-   "best": 500,
-   "turtle_wins": 1,
-   "misscon": 1,
-   "last_seen": "2026-07-28",
-   "fastest": 30,
-   "round_wins": {
-    "General Knowledge": 1
-   },
-   "aka": [
-    "Whiskey and Wellbutrin",
-    "whiskey and wellbutr"
    ]
   },
   {
@@ -116200,13 +117975,13 @@
   },
   {
    "team": "iPad kidz",
-   "games": 29,
+   "games": 30,
    "wins": 0,
-   "points": 9748,
+   "points": 10088,
    "best": 440,
    "turtle_wins": 4,
    "misscon": 0,
-   "last_seen": "2026-08-11",
+   "last_seen": "2026-11-10",
    "fastest": 24,
    "round_wins": {},
    "aka": [
@@ -116245,6 +118020,24 @@
    "round_wins": {},
    "aka": [
     "tequila n trouble"
+   ]
+  },
+  {
+   "team": "Serving Cunt Missing Answers",
+   "games": 25,
+   "wins": 0,
+   "points": 9086,
+   "best": 454,
+   "turtle_wins": 2,
+   "misscon": 0,
+   "last_seen": "2026-11-10",
+   "fastest": 40,
+   "round_wins": {},
+   "aka": [
+    "Serving Cunt Since 40",
+    "Serving cunt missing answers",
+    "serving cunt missing answers",
+    "serving cuntry"
    ]
   },
   {
@@ -116438,24 +118231,6 @@
    },
    "aka": [
     "Dolly Partons Mom"
-   ]
-  },
-  {
-   "team": "Serving Cunt Missing Answers",
-   "games": 21,
-   "wins": 0,
-   "points": 7468,
-   "best": 454,
-   "turtle_wins": 2,
-   "misscon": 0,
-   "last_seen": "2026-10-06",
-   "fastest": 31,
-   "round_wins": {},
-   "aka": [
-    "Serving Cunt Since 40",
-    "Serving cunt missing answers",
-    "serving cunt missing answers",
-    "serving cuntry"
    ]
   },
   {
@@ -116689,6 +118464,19 @@
    "aka": []
   },
   {
+   "team": "like whatever",
+   "games": 22,
+   "wins": 0,
+   "points": 6700,
+   "best": 432,
+   "turtle_wins": 3,
+   "misscon": 0,
+   "last_seen": "2026-11-10",
+   "fastest": 20,
+   "round_wins": {},
+   "aka": []
+  },
+  {
    "team": "50ate01",
    "games": 17,
    "wins": 0,
@@ -116713,6 +118501,22 @@
    "fastest": 3,
    "round_wins": {
     "Current Events": 1
+   },
+   "aka": []
+  },
+  {
+   "team": "yea cream on it",
+   "games": 13,
+   "wins": 0,
+   "points": 6110,
+   "best": 526,
+   "turtle_wins": 2,
+   "misscon": 0,
+   "last_seen": "2026-11-10",
+   "fastest": 45,
+   "round_wins": {
+    "Wildcard": 2,
+    "General Knowledge": 1
    },
    "aka": []
   },
@@ -116768,16 +118572,20 @@
    ]
   },
   {
-   "team": "like whatever",
-   "games": 20,
-   "wins": 0,
-   "points": 5994,
-   "best": 432,
+   "team": "Cherry Panda Paws",
+   "games": 13,
+   "wins": 2,
+   "points": 5831,
+   "best": 560,
    "turtle_wins": 3,
-   "misscon": 0,
-   "last_seen": "2026-08-04",
-   "fastest": 17,
-   "round_wins": {},
+   "misscon": 1,
+   "last_seen": "2026-10-13",
+   "fastest": 68,
+   "round_wins": {
+    "Name That Tune": 2,
+    "Wildcard": 1,
+    "Wildcard 2": 1
+   },
    "aka": []
   },
   {
@@ -116848,23 +118656,6 @@
    ]
   },
   {
-   "team": "Cherry Panda Paws",
-   "games": 12,
-   "wins": 2,
-   "points": 5391,
-   "best": 560,
-   "turtle_wins": 3,
-   "misscon": 0,
-   "last_seen": "2026-09-22",
-   "fastest": 63,
-   "round_wins": {
-    "Name That Tune": 2,
-    "Wildcard": 1,
-    "Wildcard 2": 1
-   },
-   "aka": []
-  },
-  {
    "team": "penis bobenis",
    "games": 12,
    "wins": 0,
@@ -116876,6 +118667,22 @@
    "fastest": 5,
    "round_wins": {},
    "aka": []
+  },
+  {
+   "team": "syracuties",
+   "games": 12,
+   "wins": 0,
+   "points": 5282,
+   "best": 522,
+   "turtle_wins": 3,
+   "misscon": 3,
+   "last_seen": "2026-11-03",
+   "fastest": 34,
+   "round_wins": {},
+   "aka": [
+    "syraBOOBies",
+    "syrab00bies"
+   ]
   },
   {
    "team": "Face Down Stats Up",
@@ -116951,6 +118758,21 @@
    "aka": [
     "answer? i hardly know her"
    ]
+  },
+  {
+   "team": "voodoo clams",
+   "games": 13,
+   "wins": 0,
+   "points": 4668,
+   "best": 472,
+   "turtle_wins": 3,
+   "misscon": 0,
+   "last_seen": "2026-10-20",
+   "fastest": 25,
+   "round_wins": {
+    "Wildcard": 1
+   },
+   "aka": []
   },
   {
    "team": "Crystal Queer",
@@ -117075,6 +118897,22 @@
    ]
   },
   {
+   "team": "Wolf Birds",
+   "games": 11,
+   "wins": 0,
+   "points": 4398,
+   "best": 456,
+   "turtle_wins": 1,
+   "misscon": 1,
+   "last_seen": "2026-11-10",
+   "fastest": 9,
+   "round_wins": {},
+   "aka": [
+    "Wolf birds",
+    "wolf birds"
+   ]
+  },
+  {
    "team": "Her Late Vagestys Se",
    "games": 10,
    "wins": 0,
@@ -117107,37 +118945,6 @@
    "aka": [
     "Post Grape Nut Clari"
    ]
-  },
-  {
-   "team": "voodoo clams",
-   "games": 12,
-   "wins": 0,
-   "points": 4246,
-   "best": 472,
-   "turtle_wins": 3,
-   "misscon": 0,
-   "last_seen": "2026-10-06",
-   "fastest": 24,
-   "round_wins": {
-    "Wildcard": 1
-   },
-   "aka": []
-  },
-  {
-   "team": "yea cream on it",
-   "games": 9,
-   "wins": 0,
-   "points": 4246,
-   "best": 502,
-   "turtle_wins": 1,
-   "misscon": 0,
-   "last_seen": "2026-10-06",
-   "fastest": 33,
-   "round_wins": {
-    "Wildcard": 2,
-    "General Knowledge": 1
-   },
-   "aka": []
   },
   {
    "team": "Scoregasm",
@@ -117223,18 +119030,19 @@
    ]
   },
   {
-   "team": "syracuties",
-   "games": 9,
+   "team": "Cunt Wrap Supreme",
+   "games": 12,
    "wins": 0,
-   "points": 4080,
-   "best": 522,
-   "turtle_wins": 3,
-   "misscon": 3,
-   "last_seen": "2026-09-29",
-   "fastest": 23,
+   "points": 4094,
+   "best": 472,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-13",
+   "fastest": 14,
    "round_wins": {},
    "aka": [
-    "syraBOOBies"
+    "Cuntwrap Supreme",
+    "cuntwrap supreme"
    ]
   },
   {
@@ -117309,6 +119117,24 @@
    "aka": [
     "Daddy Went To Jared",
     "Daddy went to Jared"
+   ]
+  },
+  {
+   "team": "Prolapse in Judgment",
+   "games": 10,
+   "wins": 0,
+   "points": 3987,
+   "best": 458,
+   "turtle_wins": 0,
+   "misscon": 2,
+   "last_seen": "2026-11-10",
+   "fastest": 22,
+   "round_wins": {
+    "Wildcard": 1
+   },
+   "aka": [
+    "Prolapse in Judgement",
+    "Prolips in Judgment"
    ]
   },
   {
@@ -117424,22 +119250,6 @@
    "fastest": 10,
    "round_wins": {},
    "aka": []
-  },
-  {
-   "team": "Cunt Wrap Supreme",
-   "games": 11,
-   "wins": 0,
-   "points": 3750,
-   "best": 472,
-   "turtle_wins": 0,
-   "misscon": 0,
-   "last_seen": "2026-04-21",
-   "fastest": 12,
-   "round_wins": {},
-   "aka": [
-    "Cuntwrap Supreme",
-    "cuntwrap supreme"
-   ]
   },
   {
    "team": "NapoleonSolo",
@@ -117691,6 +119501,34 @@
    "aka": []
   },
   {
+   "team": "nurse girls",
+   "games": 11,
+   "wins": 0,
+   "points": 3271,
+   "best": 434,
+   "turtle_wins": 1,
+   "misscon": 1,
+   "last_seen": "2026-11-10",
+   "fastest": 5,
+   "round_wins": {},
+   "aka": [
+    "Nurse Girls"
+   ]
+  },
+  {
+   "team": "Toms Deus Ex Machina of Pickled Enigmas",
+   "games": 8,
+   "wins": 0,
+   "points": 3258,
+   "best": 488,
+   "turtle_wins": 1,
+   "misscon": 0,
+   "last_seen": "2026-11-10",
+   "fastest": 30,
+   "round_wins": {},
+   "aka": []
+  },
+  {
    "team": "Derpalicious",
    "games": 7,
    "wins": 0,
@@ -117735,19 +119573,6 @@
    ]
   },
   {
-   "team": "Nurse Girls",
-   "games": 10,
-   "wins": 0,
-   "points": 3161,
-   "best": 434,
-   "turtle_wins": 1,
-   "misscon": 1,
-   "last_seen": "2025-05-27",
-   "fastest": 5,
-   "round_wins": {},
-   "aka": []
-  },
-  {
    "team": "Risky Ratios",
    "games": 7,
    "wins": 0,
@@ -117779,6 +119604,21 @@
    "aka": [
     "Haywood Jablowme",
     "Heywood Jablowme"
+   ]
+  },
+  {
+   "team": "Russian Dolls",
+   "games": 7,
+   "wins": 0,
+   "points": 2984,
+   "best": 472,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-27",
+   "fastest": 2,
+   "round_wins": {},
+   "aka": [
+    "Russian Dolla"
    ]
   },
   {
@@ -118047,6 +119887,19 @@
    "aka": []
   },
   {
+   "team": "Catherine McCunty",
+   "games": 7,
+   "wins": 0,
+   "points": 2618,
+   "best": 448,
+   "turtle_wins": 0,
+   "misscon": 1,
+   "last_seen": "2026-11-10",
+   "fastest": 13,
+   "round_wins": {},
+   "aka": []
+  },
+  {
    "team": "Technically Vers",
    "games": 6,
    "wins": 0,
@@ -118181,20 +120034,19 @@
    ]
   },
   {
-   "team": "Wolf Birds",
+   "team": "Neil Forcox",
    "games": 6,
    "wins": 0,
-   "points": 2398,
-   "best": 456,
-   "turtle_wins": 1,
-   "misscon": 1,
-   "last_seen": "2026-10-06",
-   "fastest": 4,
-   "round_wins": {},
-   "aka": [
-    "Wolf birds",
-    "wolf birds"
-   ]
+   "points": 2402,
+   "best": 492,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-11-10",
+   "fastest": 1,
+   "round_wins": {
+    "Name That Tune": 1
+   },
+   "aka": []
   },
   {
    "team": "sir squirts a lot",
@@ -118554,21 +120406,6 @@
    "aka": []
   },
   {
-   "team": "Russian Dolls",
-   "games": 5,
-   "wins": 0,
-   "points": 2152,
-   "best": 472,
-   "turtle_wins": 0,
-   "misscon": 0,
-   "last_seen": "2026-10-06",
-   "fastest": 1,
-   "round_wins": {},
-   "aka": [
-    "Russian Dolla"
-   ]
-  },
-  {
    "team": "snowed in at the cun",
    "games": 5,
    "wins": 0,
@@ -118692,6 +120529,19 @@
    "aka": [
     "low Hung froots"
    ]
+  },
+  {
+   "team": "Smarty Pints",
+   "games": 8,
+   "wins": 0,
+   "points": 2100,
+   "best": 436,
+   "turtle_wins": 2,
+   "misscon": 0,
+   "last_seen": "2026-11-10",
+   "fastest": 6,
+   "round_wins": {},
+   "aka": []
   },
   {
    "team": "Quiz In My Pants",
@@ -119157,21 +121007,6 @@
     "Wildcard": 1
    },
    "aka": []
-  },
-  {
-   "team": "Prolapse in Judgment",
-   "games": 5,
-   "wins": 0,
-   "points": 1911,
-   "best": 449,
-   "turtle_wins": 0,
-   "misscon": 1,
-   "last_seen": "2026-10-06",
-   "fastest": 10,
-   "round_wins": {},
-   "aka": [
-    "Prolapse in Judgement"
-   ]
   },
   {
    "team": "Our Bussy Schedule",
@@ -119764,6 +121599,21 @@
    "aka": []
   },
   {
+   "team": "hi my name is Barry and Im an alcoholic",
+   "games": 4,
+   "wins": 0,
+   "points": 1586,
+   "best": 512,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-13",
+   "fastest": 4,
+   "round_wins": {
+    "General Knowledge": 1
+   },
+   "aka": []
+  },
+  {
    "team": "Helen Heels",
    "games": 7,
    "wins": 0,
@@ -119820,19 +121670,6 @@
    "aka": [
     "Midsommartime Madnes"
    ]
-  },
-  {
-   "team": "Catherine McCunty",
-   "games": 4,
-   "wins": 0,
-   "points": 1550,
-   "best": 448,
-   "turtle_wins": 0,
-   "misscon": 0,
-   "last_seen": "2026-09-22",
-   "fastest": 10,
-   "round_wins": {},
-   "aka": []
   },
   {
    "team": "Only Quizzers In the",
@@ -120584,6 +122421,21 @@
    ]
   },
   {
+   "team": "munch ladies",
+   "games": 4,
+   "wins": 0,
+   "points": 1292,
+   "best": 520,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-11-10",
+   "fastest": 1,
+   "round_wins": {},
+   "aka": [
+    "Munch Ladies"
+   ]
+  },
+  {
    "team": "Latter Day Taints",
    "games": 4,
    "wins": 0,
@@ -120596,21 +122448,6 @@
    "round_wins": {},
    "aka": [
     "latter day taints"
-   ]
-  },
-  {
-   "team": "and they were roommates",
-   "games": 4,
-   "wins": 0,
-   "points": 1286,
-   "best": 346,
-   "turtle_wins": 1,
-   "misscon": 0,
-   "last_seen": "2026-08-18",
-   "fastest": 8,
-   "round_wins": {},
-   "aka": [
-    "and they were roomates"
    ]
   },
   {
@@ -120827,19 +122664,6 @@
    "turtle_wins": 2,
    "misscon": 0,
    "last_seen": "2020-02-04",
-   "fastest": 13,
-   "round_wins": {},
-   "aka": []
-  },
-  {
-   "team": "Toms Deus Ex Machina of Pickled Enigmas",
-   "games": 3,
-   "wins": 0,
-   "points": 1236,
-   "best": 488,
-   "turtle_wins": 0,
-   "misscon": 0,
-   "last_seen": "2026-10-06",
    "fastest": 13,
    "round_wins": {},
    "aka": []
@@ -121131,19 +122955,6 @@
    "aka": [
     "4 Non Blondes"
    ]
-  },
-  {
-   "team": "hi my name is Barry and Im an alcoholic",
-   "games": 3,
-   "wins": 0,
-   "points": 1176,
-   "best": 512,
-   "turtle_wins": 0,
-   "misscon": 0,
-   "last_seen": "2026-10-06",
-   "fastest": 4,
-   "round_wins": {},
-   "aka": []
   },
   {
    "team": "Slava Ukraine",
@@ -124082,6 +125893,21 @@
    "aka": []
   },
   {
+   "team": "And They Were Roommates ish",
+   "games": 3,
+   "wins": 0,
+   "points": 794,
+   "best": 310,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-13",
+   "fastest": 2,
+   "round_wins": {},
+   "aka": [
+    "and they were roommates"
+   ]
+  },
+  {
    "team": "5 dollar footlong",
    "games": 2,
    "wins": 0,
@@ -124637,6 +126463,21 @@
    "aka": []
   },
   {
+   "team": "double trouble",
+   "games": 3,
+   "wins": 0,
+   "points": 738,
+   "best": 308,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-13",
+   "fastest": 4,
+   "round_wins": {},
+   "aka": [
+    "Double Trouble"
+   ]
+  },
+  {
    "team": "Nickis Sons",
    "games": 2,
    "wins": 0,
@@ -124738,6 +126579,19 @@
    "aka": [
     "not peegs"
    ]
+  },
+  {
+   "team": "spooky snoopy",
+   "games": 2,
+   "wins": 0,
+   "points": 732,
+   "best": 412,
+   "turtle_wins": 1,
+   "misscon": 0,
+   "last_seen": "2026-10-27",
+   "fastest": 1,
+   "round_wins": {},
+   "aka": []
   },
   {
    "team": "Barretobar",
@@ -124990,6 +126844,21 @@
    "aka": []
   },
   {
+   "team": "Golden Gays",
+   "games": 2,
+   "wins": 0,
+   "points": 694,
+   "best": 434,
+   "turtle_wins": 1,
+   "misscon": 0,
+   "last_seen": "2026-11-10",
+   "fastest": 0,
+   "round_wins": {},
+   "aka": [
+    "golden gays"
+   ]
+  },
+  {
    "team": "TopsCantBeBottoms",
    "games": 2,
    "wins": 0,
@@ -125012,6 +126881,19 @@
    "misscon": 0,
    "last_seen": "2025-06-17",
    "fastest": 1,
+   "round_wins": {},
+   "aka": []
+  },
+  {
+   "team": "and they were roomates",
+   "games": 2,
+   "wins": 0,
+   "points": 692,
+   "best": 346,
+   "turtle_wins": 1,
+   "misscon": 0,
+   "last_seen": "2025-06-10",
+   "fastest": 6,
    "round_wins": {},
    "aka": []
   },
@@ -125813,19 +127695,6 @@
    ]
   },
   {
-   "team": "Smarty Pints",
-   "games": 3,
-   "wins": 0,
-   "points": 592,
-   "best": 360,
-   "turtle_wins": 1,
-   "misscon": 0,
-   "last_seen": "2026-10-06",
-   "fastest": 1,
-   "round_wins": {},
-   "aka": []
-  },
-  {
    "team": "i just shoved a nuke",
    "games": 2,
    "wins": 0,
@@ -126517,6 +128386,19 @@
    "aka": []
   },
   {
+   "team": "Confessions III Season of the Bitch",
+   "games": 1,
+   "wins": 0,
+   "points": 554,
+   "best": 554,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-27",
+   "fastest": 2,
+   "round_wins": {},
+   "aka": []
+  },
+  {
    "team": "BEANS?",
    "games": 2,
    "wins": 0,
@@ -126583,6 +128465,19 @@
    "turtle_wins": 0,
    "misscon": 0,
    "last_seen": "2026-03-31",
+   "fastest": 1,
+   "round_wins": {},
+   "aka": []
+  },
+  {
+   "team": "drop your bush",
+   "games": 3,
+   "wins": 0,
+   "points": 552,
+   "best": 250,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-11-03",
    "fastest": 1,
    "round_wins": {},
    "aka": []
@@ -126692,21 +128587,6 @@
     "Wildcard": 1
    },
    "aka": []
-  },
-  {
-   "team": "double trouble",
-   "games": 2,
-   "wins": 0,
-   "points": 548,
-   "best": 308,
-   "turtle_wins": 0,
-   "misscon": 0,
-   "last_seen": "2022-04-19",
-   "fastest": 4,
-   "round_wins": {},
-   "aka": [
-    "Double Trouble"
-   ]
   },
   {
    "team": "Welcome Back Daddy T",
@@ -131737,6 +133617,19 @@
    "aka": []
   },
   {
+   "team": "Pumpkin Panda Paws",
+   "games": 1,
+   "wins": 0,
+   "points": 488,
+   "best": 488,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-27",
+   "fastest": 4,
+   "round_wins": {},
+   "aka": []
+  },
+  {
    "team": "lez be honest",
    "games": 1,
    "wins": 0,
@@ -132846,6 +134739,19 @@
    "turtle_wins": 0,
    "misscon": 0,
    "last_seen": "2024-08-06",
+   "fastest": 4,
+   "round_wins": {},
+   "aka": []
+  },
+  {
+   "team": "Blue Kansas",
+   "games": 1,
+   "wins": 0,
+   "points": 478,
+   "best": 478,
+   "turtle_wins": 1,
+   "misscon": 0,
+   "last_seen": "2026-11-03",
    "fastest": 4,
    "round_wins": {},
    "aka": []
@@ -134715,6 +136621,19 @@
    "aka": []
   },
   {
+   "team": "you can put ehhhhhhhverything on the pizza",
+   "games": 1,
+   "wins": 0,
+   "points": 464,
+   "best": 464,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-20",
+   "fastest": 2,
+   "round_wins": {},
+   "aka": []
+  },
+  {
    "team": "Santas little workshop of horrors",
    "games": 1,
    "wins": 0,
@@ -135496,6 +137415,21 @@
    "fastest": 4,
    "round_wins": {},
    "aka": []
+  },
+  {
+   "team": "Oliver Closehoff",
+   "games": 2,
+   "wins": 0,
+   "points": 460,
+   "best": 260,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-20",
+   "fastest": 0,
+   "round_wins": {},
+   "aka": [
+    "Oliver Closeoff"
+   ]
   },
   {
    "team": "BRATatouille and Cun",
@@ -137405,6 +139339,19 @@
    "misscon": 0,
    "last_seen": "2026-08-18",
    "fastest": 0,
+   "round_wins": {},
+   "aka": []
+  },
+  {
+   "team": "Prada Panda Paws",
+   "games": 1,
+   "wins": 0,
+   "points": 450,
+   "best": 450,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-11-03",
+   "fastest": 5,
    "round_wins": {},
    "aka": []
   },
@@ -139661,6 +141608,19 @@
    "aka": []
   },
   {
+   "team": "Look at this dog",
+   "games": 1,
+   "wins": 0,
+   "points": 436,
+   "best": 436,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-11-10",
+   "fastest": 3,
+   "round_wins": {},
+   "aka": []
+  },
+  {
    "team": "MILFs Against Missio",
    "games": 1,
    "wins": 0,
@@ -139711,19 +141671,6 @@
    "misscon": 0,
    "last_seen": "2021-04-13",
    "fastest": 2,
-   "round_wins": {},
-   "aka": []
-  },
-  {
-   "team": "golden gays",
-   "games": 1,
-   "wins": 0,
-   "points": 434,
-   "best": 434,
-   "turtle_wins": 1,
-   "misscon": 0,
-   "last_seen": "2021-07-27",
-   "fastest": 0,
    "round_wins": {},
    "aka": []
   },
@@ -141126,6 +143073,19 @@
    "turtle_wins": 0,
    "misscon": 0,
    "last_seen": "2026-06-02",
+   "fastest": 0,
+   "round_wins": {},
+   "aka": []
+  },
+  {
+   "team": "Unleashed Passions",
+   "games": 2,
+   "wins": 0,
+   "points": 430,
+   "best": 290,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-11-10",
    "fastest": 0,
    "round_wins": {},
    "aka": []
@@ -143001,19 +144961,6 @@
    "aka": []
   },
   {
-   "team": "Neil Forcox",
-   "games": 1,
-   "wins": 0,
-   "points": 420,
-   "best": 420,
-   "turtle_wins": 0,
-   "misscon": 0,
-   "last_seen": "2026-10-06",
-   "fastest": 0,
-   "round_wins": {},
-   "aka": []
-  },
-  {
    "team": "I'm a Keeper",
    "games": 1,
    "wins": 0,
@@ -143643,6 +145590,32 @@
    "turtle_wins": 0,
    "misscon": 0,
    "last_seen": "2026-08-18",
+   "fastest": 2,
+   "round_wins": {},
+   "aka": []
+  },
+  {
+   "team": "Gotta Stay Bi",
+   "games": 1,
+   "wins": 0,
+   "points": 414,
+   "best": 414,
+   "turtle_wins": 1,
+   "misscon": 0,
+   "last_seen": "2026-10-13",
+   "fastest": 2,
+   "round_wins": {},
+   "aka": []
+  },
+  {
+   "team": "lexi's clit",
+   "games": 1,
+   "wins": 0,
+   "points": 414,
+   "best": 414,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-11-03",
    "fastest": 2,
    "round_wins": {},
    "aka": []
@@ -144716,6 +146689,19 @@
    "aka": []
   },
   {
+   "team": "The Quizly Bear",
+   "games": 1,
+   "wins": 0,
+   "points": 410,
+   "best": 410,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-27",
+   "fastest": 0,
+   "round_wins": {},
+   "aka": []
+  },
+  {
    "team": "TRAUMA CENTER",
    "games": 1,
    "wins": 0,
@@ -145263,6 +147249,19 @@
    "misscon": 1,
    "last_seen": "2026-07-07",
    "fastest": 1,
+   "round_wins": {},
+   "aka": []
+  },
+  {
+   "team": "RedRumMates",
+   "games": 1,
+   "wins": 0,
+   "points": 404,
+   "best": 404,
+   "turtle_wins": 1,
+   "misscon": 0,
+   "last_seen": "2026-10-27",
+   "fastest": 3,
    "round_wins": {},
    "aka": []
   },
@@ -146202,6 +148201,19 @@
    "aka": []
   },
   {
+   "team": "TOPSRULE",
+   "games": 1,
+   "wins": 0,
+   "points": 400,
+   "best": 400,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-11-10",
+   "fastest": 0,
+   "round_wins": {},
+   "aka": []
+  },
+  {
    "team": "The thirst traps",
    "games": 1,
    "wins": 0,
@@ -146498,6 +148510,19 @@
    "turtle_wins": 0,
    "misscon": 0,
    "last_seen": "2026-09-22",
+   "fastest": 3,
+   "round_wins": {},
+   "aka": []
+  },
+  {
+   "team": "tatosalad",
+   "games": 1,
+   "wins": 0,
+   "points": 396,
+   "best": 396,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-20",
    "fastest": 3,
    "round_wins": {},
    "aka": []
@@ -147702,6 +149727,19 @@
    "turtle_wins": 0,
    "misscon": 0,
    "last_seen": "2026-08-18",
+   "fastest": 0,
+   "round_wins": {},
+   "aka": []
+  },
+  {
+   "team": "Chismosas",
+   "games": 1,
+   "wins": 0,
+   "points": 390,
+   "best": 390,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-20",
    "fastest": 0,
    "round_wins": {},
    "aka": []
@@ -150570,6 +152608,19 @@
    "aka": []
   },
   {
+   "team": "Scissor kickers",
+   "games": 1,
+   "wins": 0,
+   "points": 372,
+   "best": 372,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-13",
+   "fastest": 1,
+   "round_wins": {},
+   "aka": []
+  },
+  {
    "team": "Smokey and the Bandi",
    "games": 1,
    "wins": 0,
@@ -151027,6 +153078,19 @@
    "misscon": 0,
    "last_seen": "2026-08-04",
    "fastest": 1,
+   "round_wins": {},
+   "aka": []
+  },
+  {
+   "team": "Una's Bitches",
+   "games": 1,
+   "wins": 0,
+   "points": 370,
+   "best": 370,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-11-10",
+   "fastest": 0,
    "round_wins": {},
    "aka": []
   },
@@ -152337,6 +154401,32 @@
    "aka": []
   },
   {
+   "team": "5ate01",
+   "games": 1,
+   "wins": 0,
+   "points": 360,
+   "best": 360,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-13",
+   "fastest": 0,
+   "round_wins": {},
+   "aka": []
+  },
+  {
+   "team": "Ya know Blanche we got rats in the cellar",
+   "games": 1,
+   "wins": 0,
+   "points": 360,
+   "best": 360,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-27",
+   "fastest": 0,
+   "round_wins": {},
+   "aka": []
+  },
+  {
    "team": "Adam",
    "games": 1,
    "wins": 0,
@@ -152540,6 +154630,19 @@
    "turtle_wins": 0,
    "misscon": 0,
    "last_seen": "2025-07-29",
+   "fastest": 3,
+   "round_wins": {},
+   "aka": []
+  },
+  {
+   "team": "Rye or Die",
+   "games": 1,
+   "wins": 0,
+   "points": 356,
+   "best": 356,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-20",
    "fastest": 3,
    "round_wins": {},
    "aka": []
@@ -155573,6 +157676,19 @@
    "aka": []
   },
   {
+   "team": "lexi girl loves pierogies",
+   "games": 1,
+   "wins": 0,
+   "points": 332,
+   "best": 332,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-11-03",
+   "fastest": 1,
+   "round_wins": {},
+   "aka": []
+  },
+  {
    "team": "bear balls",
    "games": 1,
    "wins": 0,
@@ -156082,6 +158198,32 @@
    "aka": []
   },
   {
+   "team": "social werk",
+   "games": 1,
+   "wins": 0,
+   "points": 330,
+   "best": 330,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-13",
+   "fastest": 0,
+   "round_wins": {},
+   "aka": []
+  },
+  {
+   "team": "mulletmaxxing",
+   "games": 1,
+   "wins": 0,
+   "points": 330,
+   "best": 330,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-27",
+   "fastest": 0,
+   "round_wins": {},
+   "aka": []
+  },
+  {
    "team": "birthdaybitches",
    "games": 1,
    "wins": 0,
@@ -156303,6 +158445,19 @@
    "aka": []
   },
   {
+   "team": "Scarlet's Pussy Palace",
+   "games": 1,
+   "wins": 0,
+   "points": 326,
+   "best": 326,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-13",
+   "fastest": 3,
+   "round_wins": {},
+   "aka": []
+  },
+  {
    "team": "Walmart Inc",
    "games": 1,
    "wins": 0,
@@ -156428,6 +158583,19 @@
    "turtle_wins": 0,
    "misscon": 0,
    "last_seen": "2025-03-18",
+   "fastest": 2,
+   "round_wins": {},
+   "aka": []
+  },
+  {
+   "team": "rim reapers",
+   "games": 1,
+   "wins": 0,
+   "points": 324,
+   "best": 324,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-11-10",
    "fastest": 2,
    "round_wins": {},
    "aka": []
@@ -157150,19 +159318,6 @@
    "aka": []
   },
   {
-   "team": "spooky snoopy",
-   "games": 1,
-   "wins": 0,
-   "points": 320,
-   "best": 320,
-   "turtle_wins": 0,
-   "misscon": 0,
-   "last_seen": "2026-10-06",
-   "fastest": 0,
-   "round_wins": {},
-   "aka": []
-  },
-  {
    "team": "clawed",
    "games": 1,
    "wins": 0,
@@ -157615,6 +159770,19 @@
    "turtle_wins": 0,
    "misscon": 0,
    "last_seen": "2026-07-28",
+   "fastest": 2,
+   "round_wins": {},
+   "aka": []
+  },
+  {
+   "team": "ultralight",
+   "games": 1,
+   "wins": 0,
+   "points": 314,
+   "best": 314,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-20",
    "fastest": 2,
    "round_wins": {},
    "aka": []
@@ -158595,6 +160763,19 @@
    "aka": []
   },
   {
+   "team": "Jumpkin Kie",
+   "games": 1,
+   "wins": 0,
+   "points": 310,
+   "best": 310,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-20",
+   "fastest": 0,
+   "round_wins": {},
+   "aka": []
+  },
+  {
    "team": "shebettawork",
    "games": 1,
    "wins": 0,
@@ -158850,6 +161031,19 @@
    "turtle_wins": 0,
    "misscon": 0,
    "last_seen": "2026-02-24",
+   "fastest": 2,
+   "round_wins": {},
+   "aka": []
+  },
+  {
+   "team": "Bluekakke",
+   "games": 1,
+   "wins": 0,
+   "points": 304,
+   "best": 304,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-11-10",
    "fastest": 2,
    "round_wins": {},
    "aka": []
@@ -160122,6 +162316,19 @@
    "aka": []
   },
   {
+   "team": "Swamp Monsters",
+   "games": 1,
+   "wins": 0,
+   "points": 290,
+   "best": 290,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-11-10",
+   "fastest": 0,
+   "round_wins": {},
+   "aka": []
+  },
+  {
    "team": "NUDEZ IN DA BATHROOM",
    "games": 1,
    "wins": 0,
@@ -161125,6 +163332,19 @@
    "aka": []
   },
   {
+   "team": "Cherry Mack",
+   "games": 2,
+   "wins": 0,
+   "points": 272,
+   "best": 222,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-13",
+   "fastest": 1,
+   "round_wins": {},
+   "aka": []
+  },
+  {
    "team": "Breathany's Foxy Baddies",
    "games": 1,
    "wins": 0,
@@ -161133,6 +163353,19 @@
    "turtle_wins": 0,
    "misscon": 0,
    "last_seen": "2026-08-18",
+   "fastest": 1,
+   "round_wins": {},
+   "aka": []
+  },
+  {
+   "team": "fartttttt",
+   "games": 1,
+   "wins": 0,
+   "points": 272,
+   "best": 272,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-13",
    "fastest": 1,
    "round_wins": {},
    "aka": []
@@ -161840,6 +164073,19 @@
    "aka": []
   },
   {
+   "team": "PennRico",
+   "games": 1,
+   "wins": 0,
+   "points": 262,
+   "best": 262,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-13",
+   "fastest": 1,
+   "round_wins": {},
+   "aka": []
+  },
+  {
    "team": "Royalty",
    "games": 1,
    "wins": 0,
@@ -162128,19 +164374,6 @@
    "aka": []
   },
   {
-   "team": "Oliver Closeoff",
-   "games": 1,
-   "wins": 0,
-   "points": 260,
-   "best": 260,
-   "turtle_wins": 0,
-   "misscon": 0,
-   "last_seen": "2024-06-18",
-   "fastest": 0,
-   "round_wins": {},
-   "aka": []
-  },
-  {
    "team": "LISAHHHH",
    "games": 2,
    "wins": 0,
@@ -162320,6 +164553,19 @@
    "turtle_wins": 1,
    "misscon": 0,
    "last_seen": "2026-08-18",
+   "fastest": 0,
+   "round_wins": {},
+   "aka": []
+  },
+  {
+   "team": "Scream and Cream",
+   "games": 1,
+   "wins": 0,
+   "points": 260,
+   "best": 260,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-27",
    "fastest": 0,
    "round_wins": {},
    "aka": []
@@ -163614,6 +165860,19 @@
    "aka": []
   },
   {
+   "team": "BIG BOY",
+   "games": 1,
+   "wins": 0,
+   "points": 232,
+   "best": 232,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-11-03",
+   "fastest": 1,
+   "round_wins": {},
+   "aka": []
+  },
+  {
    "team": "Beyonce",
    "games": 1,
    "wins": 0,
@@ -163910,6 +166169,19 @@
    "turtle_wins": 0,
    "misscon": 0,
    "last_seen": "2026-09-22",
+   "fastest": 0,
+   "round_wins": {},
+   "aka": []
+  },
+  {
+   "team": "one of us is on a date",
+   "games": 1,
+   "wins": 0,
+   "points": 230,
+   "best": 230,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-20",
    "fastest": 0,
    "round_wins": {},
    "aka": []
@@ -164419,6 +166691,32 @@
    "turtle_wins": 0,
    "misscon": 0,
    "last_seen": "2026-09-29",
+   "fastest": 0,
+   "round_wins": {},
+   "aka": []
+  },
+  {
+   "team": "fishy woo woo 2",
+   "games": 1,
+   "wins": 0,
+   "points": 220,
+   "best": 220,
+   "turtle_wins": 1,
+   "misscon": 0,
+   "last_seen": "2026-10-20",
+   "fastest": 0,
+   "round_wins": {},
+   "aka": []
+  },
+  {
+   "team": "Fish Puss",
+   "games": 1,
+   "wins": 0,
+   "points": 220,
+   "best": 220,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-11-03",
    "fastest": 0,
    "round_wins": {},
    "aka": []
@@ -165893,6 +168191,19 @@
    "aka": []
   },
   {
+   "team": "unknown",
+   "games": 1,
+   "wins": 0,
+   "points": 190,
+   "best": 190,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-27",
+   "fastest": 0,
+   "round_wins": {},
+   "aka": []
+  },
+  {
    "team": "Philly Dilly",
    "games": 1,
    "wins": 0,
@@ -166803,6 +169114,19 @@
    "aka": []
   },
   {
+   "team": "Margayrita",
+   "games": 1,
+   "wins": 0,
+   "points": 170,
+   "best": 170,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-27",
+   "fastest": 0,
+   "round_wins": {},
+   "aka": []
+  },
+  {
    "team": "Able Mable",
    "games": 1,
    "wins": 0,
@@ -167241,6 +169565,19 @@
    "misscon": 0,
    "last_seen": "2021-02-02",
    "fastest": 1,
+   "round_wins": {},
+   "aka": []
+  },
+  {
+   "team": "triviamaxxing",
+   "games": 1,
+   "wins": 0,
+   "points": 154,
+   "best": 154,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-20",
+   "fastest": 2,
    "round_wins": {},
    "aka": []
   },
@@ -168198,6 +170535,19 @@
    "aka": []
   },
   {
+   "team": "2 little gay girls",
+   "games": 1,
+   "wins": 0,
+   "points": 140,
+   "best": 140,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-20",
+   "fastest": 0,
+   "round_wins": {},
+   "aka": []
+  },
+  {
    "team": "how many people allowed on a team?",
    "games": 2,
    "wins": 0,
@@ -168531,6 +170881,19 @@
    "turtle_wins": 0,
    "misscon": 0,
    "last_seen": "2025-02-11",
+   "fastest": 1,
+   "round_wins": {},
+   "aka": []
+  },
+  {
+   "team": "snorlax",
+   "games": 1,
+   "wins": 0,
+   "points": 122,
+   "best": 122,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-20",
    "fastest": 1,
    "round_wins": {},
    "aka": []
@@ -169584,6 +171947,19 @@
    "turtle_wins": 0,
    "misscon": 0,
    "last_seen": "2026-04-14",
+   "fastest": 0,
+   "round_wins": {},
+   "aka": []
+  },
+  {
+   "team": "filet o FISH",
+   "games": 2,
+   "wins": 0,
+   "points": 100,
+   "best": 100,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-11-10",
    "fastest": 0,
    "round_wins": {},
    "aka": []
@@ -171203,19 +173579,6 @@
    "aka": []
   },
   {
-   "team": "Cherry Mack",
-   "games": 1,
-   "wins": 0,
-   "points": 50,
-   "best": 50,
-   "turtle_wins": 0,
-   "misscon": 0,
-   "last_seen": "2025-11-04",
-   "fastest": 0,
-   "round_wins": {},
-   "aka": []
-  },
-  {
    "team": "JB",
    "games": 1,
    "wins": 0,
@@ -171978,6 +174341,19 @@
    "turtle_wins": 0,
    "misscon": 0,
    "last_seen": "2026-09-01",
+   "fastest": 0,
+   "round_wins": {},
+   "aka": []
+  },
+  {
+   "team": "Dr C",
+   "games": 1,
+   "wins": 0,
+   "points": 10,
+   "best": 10,
+   "turtle_wins": 0,
+   "misscon": 0,
+   "last_seen": "2026-10-20",
    "fastest": 0,
    "round_wins": {},
    "aka": []
@@ -204498,19 +206874,19 @@
  ],
  "turtle_tally": {
   "1": 55,
-  "2": 46,
-  "3": 66,
-  "4": 56,
-  "5": 40,
-  "6": 50
+  "2": 47,
+  "3": 67,
+  "4": 57,
+  "5": 41,
+  "6": 51
  },
  "records": {
   "avg_winning_score": 541,
-  "avg_teams": 32.9,
+  "avg_teams": 33.0,
   "avg_difficulty": 71,
   "free_q_overall": {
-   "correct": 2842,
-   "answered": 3389,
+   "correct": 2963,
+   "answered": 3542,
    "pct": 84
   },
   "top_scores": [
@@ -204613,13 +206989,13 @@
    },
    {
     "label": "October",
-    "avg": 32.5,
-    "nights": 31
+    "avg": 32.9,
+    "nights": 34
    },
    {
     "label": "November",
-    "avg": 31.8,
-    "nights": 28
+    "avg": 31.9,
+    "nights": 30
    },
    {
     "label": "December",
@@ -204645,30 +207021,30 @@
    },
    {
     "label": "Fall",
-    "avg": 31.7,
-    "nights": 91
+    "avg": 31.9,
+    "nights": 96
    }
   ],
   "attendance_by_nth_tuesday": [
    {
     "label": "1st",
-    "avg": 32.8,
-    "nights": 81
+    "avg": 32.7,
+    "nights": 82
    },
    {
     "label": "2nd",
-    "avg": 33.4,
-    "nights": 81
+    "avg": 33.5,
+    "nights": 83
    },
    {
     "label": "3rd",
-    "avg": 32.8,
-    "nights": 79
+    "avg": 32.9,
+    "nights": 80
    },
    {
     "label": "4th",
     "avg": 32.6,
-    "nights": 82
+    "nights": 83
    },
    {
     "label": "5th",
@@ -204678,7 +207054,7 @@
    {
     "label": "Last",
     "avg": 32.0,
-    "nights": 80
+    "nights": 81
    }
   ],
   "best_month": {
@@ -204807,10 +207183,10 @@
     "to": "2026-06-30"
    },
    {
-    "team": "Gayzed and Confused",
+    "team": "Hugh G Rection",
     "len": 2,
-    "from": "2019-04-09",
-    "to": "2019-04-23"
+    "from": "2019-07-30",
+    "to": "2019-08-06"
    }
   ],
   "attendance_streaks": [
@@ -204878,102 +207254,102 @@
   "top10_finishes": [
    {
     "team": "Cummin In Hawt",
-    "count": 304
+    "count": 309
    },
    {
     "team": "BOGO",
-    "count": 192
+    "count": 193
    },
    {
     "team": "Carol Channing",
-    "count": 172
+    "count": 175
    },
    {
     "team": "Ride Sally's Ride",
-    "count": 162
+    "count": 166
    },
    {
     "team": "No Sports Please",
-    "count": 158
+    "count": 162
    },
    {
     "team": "The Pizza Cats",
-    "count": 141
+    "count": 145
    },
    {
     "team": "The ehhhhh Crew",
-    "count": 112
+    "count": 114
    },
    {
     "team": "My Drinking Team Has a Trivia Problem",
-    "count": 80
+    "count": 85
    },
    {
     "team": "Tom's 'Stache",
-    "count": 78
+    "count": 83
    },
    {
     "team": "Rukas and Friends",
-    "count": 70
+    "count": 73
    }
   ],
   "current_streaks": [
    {
     "team": "Cummin In Hawt",
-    "len": 24,
+    "len": 29,
     "since": "2026-04-21"
    },
    {
     "team": "No Sports Please",
-    "len": 13,
+    "len": 18,
     "since": "2026-07-14"
    },
    {
-    "team": "Gum Cutters",
-    "len": 7,
-    "since": "2026-08-25"
-   },
-   {
     "team": "Wolf Birds",
-    "len": 6,
+    "len": 11,
     "since": "2026-09-01"
    },
    {
     "team": "My Drinking Team Has a Trivia Problem",
-    "len": 5,
+    "len": 10,
     "since": "2026-09-08"
-   },
-   {
-    "team": "yea cream on it",
-    "len": 5,
-    "since": "2026-09-08"
-   },
-   {
-    "team": "BOGO",
-    "len": 4,
-    "since": "2026-09-15"
-   },
-   {
-    "team": "Russian Dolls",
-    "len": 4,
-    "since": "2026-09-15"
    },
    {
     "team": "Prolapse in Judgment",
-    "len": 3,
+    "len": 8,
     "since": "2026-09-22"
    },
    {
-    "team": "hi my name is Barry and Im an alcoholic",
-    "len": 3,
-    "since": "2026-09-22"
+    "team": "Tom's 'Stache",
+    "len": 7,
+    "since": "2026-09-29"
+   },
+   {
+    "team": "The Pizza Cats",
+    "len": 6,
+    "since": "2026-10-06"
+   },
+   {
+    "team": "Neil Forcox",
+    "len": 6,
+    "since": "2026-10-06"
+   },
+   {
+    "team": "Smarty Pints",
+    "len": 6,
+    "since": "2026-10-06"
+   },
+   {
+    "team": "Toms Deus Ex Machina of Pickled Enigmas",
+    "len": 6,
+    "since": "2026-10-06"
    }
   ],
-  "latest_night": "2026-10-06",
+  "latest_night": "2026-11-10",
   "second_finishes": [
    {
     "team": "Cummin In Hawt",
-    "count": 61
+    "count": 62
    },
    {
     "team": "Ride Sally's Ride",
@@ -204985,7 +207361,7 @@
    },
    {
     "team": "The ehhhhh Crew",
-    "count": 18
+    "count": 19
    },
    {
     "team": "The Pizza Cats",
@@ -205000,11 +207376,11 @@
     "count": 16
    },
    {
-    "team": "Ass and Titties Ass",
-    "count": 10
+    "team": "My Drinking Team Has a Trivia Problem",
+    "count": 12
    },
    {
-    "team": "My Drinking Team Has a Trivia Problem",
+    "team": "Ass and Titties Ass",
     "count": 10
    },
    {
@@ -205015,7 +207391,7 @@
   "third_finishes": [
    {
     "team": "Cummin In Hawt",
-    "count": 40
+    "count": 43
    },
    {
     "team": "Ride Sally's Ride",
@@ -205023,7 +207399,7 @@
    },
    {
     "team": "The Pizza Cats",
-    "count": 23
+    "count": 24
    },
    {
     "team": "No Sports Please",
@@ -205047,7 +207423,7 @@
    },
    {
     "team": "Tom's 'Stache",
-    "count": 7
+    "count": 8
    },
    {
     "team": "The Burgh's Best Bottom",
@@ -205058,15 +207434,15 @@
    "General Knowledge": [
     {
      "team": "Cummin In Hawt",
-     "count": 50
+     "count": 52
     },
     {
      "team": "The Pizza Cats",
-     "count": 39
+     "count": 40
     },
     {
      "team": "BOGO",
-     "count": 27
+     "count": 28
     },
     {
      "team": "No Sports Please",
@@ -205093,8 +207469,8 @@
      "count": 9
     },
     {
-     "team": "hi my name is Tom and Im an alcoholic",
-     "count": 7
+     "team": "Tom's 'Stache",
+     "count": 9
     }
    ],
    "Name That Tune": [
@@ -205104,7 +207480,7 @@
     },
     {
      "team": "Ride Sally's Ride",
-     "count": 35
+     "count": 36
     },
     {
      "team": "The ehhhhh Crew",
@@ -205112,7 +207488,7 @@
     },
     {
      "team": "The Pizza Cats",
-     "count": 18
+     "count": 19
     },
     {
      "team": "No Sports Please",
@@ -205135,14 +207511,14 @@
      "count": 10
     },
     {
-     "team": "Hugh G Rection",
-     "count": 8
+     "team": "Tom's 'Stache",
+     "count": 10
     }
    ],
    "Current Events": [
     {
      "team": "Cummin In Hawt",
-     "count": 58
+     "count": 59
     },
     {
      "team": "Ride Sally's Ride",
@@ -205150,14 +207526,14 @@
     },
     {
      "team": "No Sports Please",
-     "count": 22
-    },
-    {
-     "team": "BOGO",
-     "count": 15
+     "count": 23
     },
     {
      "team": "The Pizza Cats",
+     "count": 16
+    },
+    {
+     "team": "BOGO",
      "count": 15
     },
     {
@@ -205169,22 +207545,22 @@
      "count": 11
     },
     {
+     "team": "Tom's 'Stache",
+     "count": 11
+    },
+    {
      "team": "Would U Like a Mustache Ride",
      "count": 10
     },
     {
      "team": "The ehhhhh Crew",
      "count": 10
-    },
-    {
-     "team": "Tom's 'Stache",
-     "count": 9
     }
    ],
    "Wildcard": [
     {
      "team": "Cummin In Hawt",
-     "count": 31
+     "count": 32
     },
     {
      "team": "The Pizza Cats",
@@ -205192,7 +207568,7 @@
     },
     {
      "team": "No Sports Please",
-     "count": 28
+     "count": 29
     },
     {
      "team": "BOGO",
@@ -205200,7 +207576,7 @@
     },
     {
      "team": "The ehhhhh Crew",
-     "count": 19
+     "count": 20
     },
     {
      "team": "Carol Channing",
@@ -205215,11 +207591,11 @@
      "count": 9
     },
     {
-     "team": "Wanda Jaximoff",
-     "count": 7
+     "team": "My Drinking Team Has a Trivia Problem",
+     "count": 9
     },
     {
-     "team": "My Drinking Team Has a Trivia Problem",
+     "team": "Wanda Jaximoff",
      "count": 7
     }
    ]
@@ -205227,43 +207603,43 @@
   "fastest_fingers": [
    {
     "team": "Cummin In Hawt",
-    "count": 834
+    "count": 854
    },
    {
     "team": "The Pizza Cats",
-    "count": 553
+    "count": 577
    },
    {
     "team": "Lil Poundcake Farts",
-    "count": 477
+    "count": 492
    },
    {
     "team": "No Sports Please",
-    "count": 457
+    "count": 467
    },
    {
     "team": "hi my name is Tom and Im an alcoholic",
-    "count": 415
+    "count": 416
    },
    {
     "team": "The ehhhhh Crew",
-    "count": 387
+    "count": 392
    },
    {
     "team": "Rukas and Friends",
-    "count": 340
+    "count": 350
    },
    {
     "team": "Ride Sally's Ride",
-    "count": 285
+    "count": 292
    },
    {
     "team": "Tom's 'Stache",
-    "count": 261
+    "count": 279
    },
    {
     "team": "BOGO",
-    "count": 245
+    "count": 250
    }
   ]
  }
